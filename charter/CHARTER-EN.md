@@ -769,12 +769,13 @@ Functions:
 1. Promoting the teaching of wisdom
 
 Institution 3: The Wisdom Court
-Composition: Independent judges, international jurists, experts in ethics.
-Functions:
-1. Hearing violations of the principles of the Charter
-1. Issuing judgments that are non-binding but ethically binding
-1. Offering recommendations for redress
-1. Developing wisdom-centered jurisprudence
+Composition: Independent ethics reviewers, procedural-fairness specialists, and relevant subject-matter experts.
+Proposed functions:
+1. Conducting consent-based ethical review within a separately approved scope and procedure.
+1. Issuing reasoned, non-coercive recommendations.
+1. Offering non-coercive restorative and redress recommendations where appropriate.
+1. Publishing general guidance only under separately approved privacy and data-protection safeguards.
+The establishment or commencement of this institution or any associated service requires separate authorization. This institution does not, by itself, possess judicial, arbitral, compulsory or enforcement jurisdiction.
 
 Institution 4: The World Wisdom Network
 Composition: Universities, research centers, civil society organizations, foundations.
@@ -852,9 +853,9 @@ Accountability
 1. Redress: Restoration, apology, compensation
 
 Dispute Resolution
-1. Mediation: By the Wisdom Council
-1. Arbitration: By the Wisdom Court
-1. Referral: To existing international bodies
+1. Mediation: Voluntary mediation may be provided only through a function that is structurally independent from the Wisdom Council and any ethical-review decision-maker, subject to informed consent, impartiality, confidentiality safeguards and separately approved procedures. The establishment or commencement of such a function requires separate authorization.
+1. Arbitration: Arbitration is outside the initial scope of this Charter's implementation. This Charter does not, by itself, create arbitral authority, compulsory jurisdiction or an enforceable award. Any future proposal concerning arbitration requires a separate Charter amendment, qualified jurisdiction-specific legal review and explicit authorization before implementation.
+1. Referral: To existing international bodies, only within their respective mandates and rules and with due regard to the rights and consent of affected persons.
 
 
 Eternal Wisdom Charter   ◆   Part VII: Monitoring and Accountability
