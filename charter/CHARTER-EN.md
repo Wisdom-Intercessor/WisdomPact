@@ -1073,9 +1073,28 @@ This Charter is an "open protocol." Our aim is to create a constellation in whic
 
 Eternal Wisdom Charter   ◆   Part XI: Technical Appendix
 
-‹  ›
-‹  ›
+### Foundations, Limitations, and Horizons
 
+#### 1. Foundations of Logical and Scientific Reasoning
+
+- **Systemic order:** The Charter's claim concerning “global order” is consistent with complex-systems theory and the concept of self-organization in physics. The survival of civilization depends on harmony with the stable laws of the biosphere.
+- **Sustainability through game theory:** Commitment to peace and cooperation is not merely naïve idealism; it is framed through mathematical models of Nash equilibrium, in which, over long-term systems, cooperation is presented as the optimal strategy for the survival of all actors.
+- **Ethics in technology:** The need to connect knowledge and ethics is presented as a technical response to information entropy and the existential risks of artificial intelligence (AI alignment).
+
+#### 2. Limitations and Uncertainties
+
+We realistically acknowledge that this Pact faces the following structural challenges:
+
+- **Interpretive diversity:** Concepts such as “wisdom” and “justice” are interpreted differently across cultural contexts. This Charter does not claim to offer one rigid, universal prescription; rather, it provides a platform for ongoing dialogue toward shared understanding.
+- **Resistance from established structures:** We recognize that many provisions of this Charter—particularly those concerning the environment and the distribution of power—conflict with current economic structures built around short-term growth. Realizing this Charter requires a paradigm shift in global governance.
+- **Uncertainty in the digital transition:** The rapid development of emerging technologies may transform some traditional definitions of “humanity” and “free will.” Therefore, this document is not static and requires periodic updates based on current knowledge.
+- **Cognitive biases:** The biological limitations of the human brain in understanding large-scale and distant crises (such as climate change) are among the greatest obstacles to implementing this Pact. We emphasize the role of wisdom-centered education in overcoming these biases.
+
+#### 3. Executive Conclusion
+
+This Charter is an **open protocol**. Our goal is to create an ecosystem in which “science” is the instrument, “reason” the commander, and “wisdom” the compass. We invite thinkers, scientists, and experts to participate in the ongoing process of critique and refinement of this document.
+
+> “I know that the world is complex and I claim no miracle, but this is the most rational path that, with humanity’s current knowledge, we can chart.”
 
 Part XII: The Ten-Year Roadmap
 
