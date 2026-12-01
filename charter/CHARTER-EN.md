@@ -256,7 +256,7 @@ Etymological Definitions
 
 	Persian
 	Farzānegi (فرزانگی)
-	From "farz" (intelligence, reason)
+	An abstract noun related to *Farzāne* (فرزانه). Dehkhoda records the Middle Persian form *Farzānakīyeh* from *Farzānak*. Sources: Dehkhoda entries “فرزانگی” and “فرزانه” (Vajehyab).
 
 
 
@@ -286,15 +286,17 @@ Ramana Maharshi: Wisdom is self-knowledge (ātma-vichāra, self-inquiry).
 Khosravani Wisdom: Knowledge through intuition and the inner illumination of the heart.
 Scientific Definitions
 Contemporary psychology: Wisdom as a combination of knowledge, insight, empathy, emotional regulation, resilience and the capacity for judgment.
-The balance theory of wisdom (Baltes and Sternberg): The capacity to apply knowledge and experience toward the common good.
+Berlin Wisdom Paradigm (Baltes and colleagues, including Staudinger): A research framework for studying expert knowledge about fundamental life problems and judgment in complex, uncertain contexts. (Baltes & Staudinger, 2000, DOI: 10.1037/0003-066X.55.1.122)
+
+Sternberg’s Balance Theory of Wisdom: A framework examining the use of tacit knowledge and values to balance intrapersonal, interpersonal, and extrapersonal interests toward a common good. (Sternberg, 1998, DOI: 10.1037/1089-2680.2.4.347)
 Complexity science: Wisdom as the capacity of a system to maintain dynamic equilibrium and to adapt to change.
 Ecology: Ecosystems operate on the basis of nature's wisdom.
 Literary and Artistic Definitions
 Ferdowsi: "Mighty is the one who is wise."
-Hafez (Ghazal 3): "Speak of the minstrel and the wine; seek less the secrets of the age, / for no one has unlocked, nor will unlock, this riddle by wisdom."
+Hafez, Ghazal 3 in the consulted Ganjoor digital edition (numbering may vary by edition): “Speak of the minstrel and the wine; seek less the secrets of the age, / for no one has unlocked, nor will unlock, this riddle by wisdom.” Source: https://ganjoor.net/hafez/ghazal/sh3/ . English translator and edition attribution remain unverified; this rendering is not represented as a verified published translation.
 Saadi: "The children of Adam are limbs of a single body."
 Rumi (Masnavi, Book One): "Knowledge and wisdom are born of the lawful morsel; / love and tenderness come from the lawful morsel."
-Shakespeare: "To thine own self be true."
+Shakespeare, *Hamlet*, Act 1, Scene 3 (Polonius speaking to Laertes): “To thine own self be true.” Persian project rendering: «با خویشتن خویش صادق باش.» Source: Folger Shakespeare Library, https://www.folger.edu/explore/shakespeares-works/hamlet/read/1/3/ . The Persian is a proposed in-house translation, not a verified published translation.
 Social and Political Definitions
 Wisdom in society: The capacity of a society to resolve conflicts peacefully and to build solidarity and trust.
 Wise governance: A system in which decisions are made on the basis of collective reason, foresight, transparency, participation and accountability.
