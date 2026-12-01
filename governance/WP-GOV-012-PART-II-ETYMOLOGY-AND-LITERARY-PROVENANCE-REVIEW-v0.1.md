@@ -83,7 +83,7 @@ Use a consistent Persian transliteration for Baltes (for example «بالتس»)
 | 012-01 | فرزانگی / فرز | Current derivation unsupported; Middle Persian forms recorded | Approve conservative etymological wording or omit derivation |
 | 012-02 | Hafez | Ghazal 3 confirmed in consulted digital edition; English translator uncredited | Select edition and identify/label translation |
 | 012-03 | Shakespeare | Hamlet 1.3 confirmed; «خود باش» is a loose paraphrase | Select faithful Persian translation or label paraphrase |
-| 012-04 | Baltes / Sternberg | Distinct frameworks conflated; Persian name misspelled | Approve separate model descriptions and citations |
+| 012-04 | Baltes / Sternberg | Distinct frameworks conflated; Persian spelling «بالز» is erroneous | Approve separate model descriptions and citations |
 
 ## 4. Safeguards and limits
 
