@@ -1103,7 +1103,7 @@ Part XII: The Ten-Year Roadmap
 	Responsible party
 
 	1
-	Adoption of the Foundational Declaration by the World Assembly
+	Adoption of the Foundational Declaration by the World Wisdom Assembly
 	World Wisdom Assembly
 
 	2
