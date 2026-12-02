@@ -1,0 +1,60 @@
+name: Charter Release Candidate Build
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_candidate:
+        description: Build review-only Persian and English candidate artifacts
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  build-candidate:
+    if: inputs.build_candidate == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout frozen candidate sources
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Install document toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex texlive-lang-arabic fonts-noto-core fonts-noto-extra
+
+      - name: Build DOCX and PDF candidates
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          pandoc charter/CHARTER.md -o dist/Eternal-Wisdom-Charter-FA-RC.docx
+          pandoc charter/CHARTER-EN.md -o dist/Eternal-Wisdom-Charter-EN-RC.docx
+          pandoc charter/CHARTER.md -o dist/Eternal-Wisdom-Charter-FA-RC.pdf \
+            --pdf-engine=xelatex -V mainfont="Noto Naskh Arabic" -V geometry:margin=25mm
+          pandoc charter/CHARTER-EN.md -o dist/Eternal-Wisdom-Charter-EN-RC.pdf \
+            --pdf-engine=xelatex -V mainfont="Noto Sans" -V geometry:margin=25mm
+
+      - name: Record source and artifact checksums
+        run: |
+          set -euo pipefail
+          {
+            echo "Build timestamp (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo "Source commit: $(git rev-parse HEAD)"
+            echo
+            sha256sum charter/CHARTER.md charter/CHARTER-EN.md
+            sha256sum dist/*
+          } > dist/SHA256SUMS-and-provenance.txt
+
+      - name: Upload review-only candidate artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: eternal-wisdom-charter-review-candidate
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
