@@ -45,7 +45,7 @@ jobs:
             -V geometry:margin=25mm
           pandoc charter/CHARTER-EN.md -o dist/Eternal-Wisdom-Charter-EN-RC.pdf \
             --pdf-engine=xelatex -V lang=en-US \
-            -V mainfont="Noto Sans" -V sansfont="Noto Sans" \
+            -V mainfont="Noto Sans Arabic" -V sansfont="Noto Sans" \
             -V geometry:margin=25mm
 
       - name: Run artifact quality gate
