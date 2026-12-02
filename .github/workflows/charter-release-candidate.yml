@@ -18,27 +18,39 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: Checkout frozen candidate sources
+      - name: Checkout candidate sources
         uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.sha }}
 
-      - name: Install document toolchain
+      - name: Install document toolchain and fonts
         run: |
           sudo apt-get update
-          sudo apt-get install -y pandoc texlive-xetex texlive-lang-arabic fonts-noto-core fonts-noto-extra
+          sudo apt-get install -y pandoc texlive-xetex texlive-lang-arabic texlive-lang-european fonts-noto-core fonts-noto-extra poppler-utils python3
+
+      - name: Validate source integrity before build
+        run: |
+          python3 .github/scripts/validate-charter-rc.py --source-only
 
       - name: Build DOCX and PDF candidates
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p dist
-          pandoc charter/CHARTER.md -o dist/Eternal-Wisdom-Charter-FA-RC.docx
-          pandoc charter/CHARTER-EN.md -o dist/Eternal-Wisdom-Charter-EN-RC.docx
+          pandoc charter/CHARTER.md -o dist/Eternal-Wisdom-Charter-FA-RC.docx --metadata lang=fa-IR
+          pandoc charter/CHARTER-EN.md -o dist/Eternal-Wisdom-Charter-EN-RC.docx --metadata lang=en-US
           pandoc charter/CHARTER.md -o dist/Eternal-Wisdom-Charter-FA-RC.pdf \
-            --pdf-engine=xelatex -V mainfont="Noto Naskh Arabic" -V geometry:margin=25mm
+            --pdf-engine=xelatex -V lang=fa-IR -V dir=rtl \
+            -V mainfont="Noto Naskh Arabic" -V sansfont="Noto Sans Arabic" \
+            -V geometry:margin=25mm
           pandoc charter/CHARTER-EN.md -o dist/Eternal-Wisdom-Charter-EN-RC.pdf \
-            --pdf-engine=xelatex -V mainfont="Noto Sans" -V geometry:margin=25mm
+            --pdf-engine=xelatex -V lang=en-US \
+            -V mainfont="Noto Sans Arabic" -V sansfont="Noto Sans" \
+            -V geometry:margin=25mm
+
+      - name: Run artifact quality gate
+        run: |
+          python3 .github/scripts/validate-charter-rc.py --artifacts-only
 
       - name: Record source and artifact checksums
         run: |
