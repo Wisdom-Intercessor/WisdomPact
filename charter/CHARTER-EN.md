@@ -614,8 +614,8 @@ Fire, the light of reason, the engine of transformation and the guarantor of emp
 Article 1 – Philosophical definition. The Fire of Knowledge: "the illuminating force that, through the understanding of the systems of the world, raises collective awareness and makes possible informed and ethical choices."
 Article 2 – Scientific definition. The Fire of Knowledge includes:
 1. The production and reproduction of basic and applied knowledge (basic sciences, engineering, the humanities)
-1. Enabling technologies (information, biotechnology, energy, materials)
-1. Research infrastructure (laboratories, universities, innovation centers)
+2. Enabling technologies (information, biotechnology, energy, materials)
+3. Research infrastructure (laboratories, universities, innovation centers)
 
 Article 3 – Legal definition. Knowledge is the public right of humanity; exclusive ownership of "public awareness" is prohibited. States and institutions are responsible for guaranteeing equitable access to knowledge.
 Article 4 – Social definition. The Fire of Knowledge is the engine of advancing welfare, justice and participation. Knowledge-centered societies increase their capacity for self-governance, resilience and creativity.
