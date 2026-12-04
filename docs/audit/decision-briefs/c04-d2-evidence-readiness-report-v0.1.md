@@ -11,7 +11,7 @@ The eight internal D2 package files named by the expert-review dossier were fetc
 
 The dossier's outstanding evidence list remains materially open: the actual questionnaire/interviewer guide, food codebook, executable indicator calculations and synthetic test vectors, field dataset with sampling metadata, costing/supply inputs, jurisdiction-specific complaint procedure, and jurisdiction-specific legal analysis were not present among the inspected D2 package files.
 
-**Critical provenance blocker:** D2 materials cite page 84 of a 107-page scanned mother source. In this pass, that exact 107-page source PDF and page image were not verified. The current `charter/CHARTER.md` fetched from `main` begins with literal PDF extraction markers and identifies itself as a 57-page operational rewrite. It must not be substituted as proof of the cited 107-page source or page-84 wording. The canonical source PDF, version, checksum and page image must be recovered and checked.
+**Mother-source finding — partially resolved:** The 107-page PDF candidate was recovered from the user's Notion-linked Library entry at `/Eternal Wisdom Global Charter(Wisdom Pact).pdf`. Its size is 32,201,610 bytes and its SHA-256 (`adc8a9b50cf89f56ac9ed4a1680618fbc1e2af161e560054744ddd012464bff3`) matches the checksum previously recorded in the Notion audit. The PDF reports 107 pages; page 84 was visually inspected. It contains the family/child section and the statement that children should have access to quality, free nutrition. The D2 wording «تغذیه باکیفیت و رایگان» is a paraphrase, not a verbatim quotation. The PDF's original authorship, custody and canonical-version status are not independently established; retain it as a recovered source candidate, not yet as an authenticated canonical original. The 57-page operational `charter/CHARTER.md` remains a separate derivative and is not proof of the 107-page source.
 
 ## 2. Classification
 
@@ -19,6 +19,7 @@ The dossier's outstanding evidence list remains materially open: the actual ques
 - `REFERENCED_NOT_RECHECKED`: cited in a repository report, but source copy/version/hash was not captured in this audit.
 - `NOT_PROVIDED`: not present among the inspected D2 package files; do not infer nonexistence elsewhere.
 - `BLOCKED_PROVENANCE_CHECK`: a source claim cannot be closed until the exact source artifact and cited page are inspected.
+- `SOURCE_FOUND_PAGE_VERIFIED`: a source candidate and cited page are available and visually checked, while original custody/canonical status remains unverified.
 
 The companion CSV records each item, evidence basis, gap and next action. Blob SHAs are Git object identifiers, not independent SHA-256 checksums of downloaded files.
 
@@ -38,7 +39,7 @@ The companion CSV records each item, evidence basis, gap and next action. Blob S
 
 ## 4. Outstanding evidence
 
-1. **Mother-source provenance:** exact 107-page scanned source, its version and checksum, and visual verification of page 84.
+1. **Mother-source provenance:** source candidate and page 84 recovered/verified; original authorship, custody and canonical-version status remain open.
 2. **Survey instrument:** actual questionnaire and interviewer guide.
 3. **Food coding:** source-mapped codebook, including mixed dishes, local foods and missing/ambiguous cases.
 4. **Reproducibility:** calculation implementation, synthetic test data, expected outputs and edge-case tests.
@@ -50,7 +51,7 @@ The companion CSV records each item, evidence basis, gap and next action. Blob S
 
 ## 5. Safe next sequence
 
-- First resolve the mother-source provenance blocker and verify the page-84 quotation against the page image.
+- Preserve the recovered PDF candidate and page-84 image evidence; establish source custody/origin and canonical-version status before closing provenance fully.
 - Then assemble a source bundle with exact versions, access dates, page/table references and cryptographic hashes.
 - Build the questionnaire, codebook and synthetic test suite only against the locked official methodology; do not collect child data until ethics, consent/assent, data protection and jurisdictional approvals are established.
 - Keep field evidence and costing explicitly unavailable until lawful, authoritative inputs exist.
@@ -60,3 +61,14 @@ The companion CSV records each item, evidence basis, gap and next action. Blob S
 ## 6. Governance boundary
 
 This inventory does not amend the Charter, approve D2, choose F1/F2, set a nutrition package or budget, validate legal rights, authorize field research, contact reviewers, or change the release status. D2 remains non-approved; F1/F2 remain undecided; RC remains `HOLD`.
+
+
+## 7. Recovered mother-source candidate — page 84 verification
+
+- Library path: `/Eternal Wisdom Global Charter(Wisdom Pact).pdf`.
+- File size: 32,201,610 bytes; PDF page count: 107.
+- SHA-256: `adc8a9b50cf89f56ac9ed4a1680618fbc1e2af161e560054744ddd012464bff3`; matches the checksum recorded in the prior Notion audit entry.
+- Page 84 was rendered and visually inspected. It is within the family/child section and includes the statement that children should have access to quality, free nutrition.
+- Wording control: D2's «تغذیه باکیفیت و رایگان» is a concise paraphrase. It should not be presented as a verbatim quotation; the trace should cite the full source sentence and page.
+- Limitation: checksum continuity establishes byte identity with the previously recorded file, not the original author's identity, publication provenance or authority to treat this scan as the canonical source.
+- Disposition: page-level source check completed; provenance only partially resolved. No Charter text changed and no D2 approval follows from this check.
