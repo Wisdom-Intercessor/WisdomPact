@@ -206,7 +206,7 @@ This document does not replace a separate protocol for complaints, responses, re
 - [ ] A data-protection policy and retention period are approved.
 - [ ] Accessibility and non-discrimination have been assessed in practice.
 - [ ] The Persian and English versions have been checked for semantic and terminological alignment.
-- [ ] The approving authority, version, date, and scope of adoption are clear.
+- [ ] The approving authority, version, effective date, and scope of adoption are clear.
 - [ ] Independent legal review has been completed in jurisdictions where required.
 
 ## 15. Sources and Control Status
