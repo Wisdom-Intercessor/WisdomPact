@@ -1,4 +1,4 @@
-# WI-GOV — Framework for Selection, Terms of Service, Removal, Succession, and Conflicts of Interest
+# WI-GOV — Framework for Selection, Term of Office, Removal, Succession, and Conflicts of Interest
 
 **Identifier:** WI-GOV-PROTOCOL-001 | **Version:** 0.2 | **Status:** Consultative draft; non-normative; not approved | **Date:** 2026-12-05
 
@@ -70,7 +70,7 @@ Notice must not disclose confidential information or data about other candidates
 
 The selection model, composition of evaluators, quorum, voting method, abstentions, deadlock resolution, and confirming authority must be specified separately for each role before the process begins. This version endorses or approves no particular model or number. The reasons for the decision, any dissenting view, conflict-of-interest declarations, and final outcome must be recorded. Appeals concerning the process or outcome must be referred to an authority independent of the original decision-maker.
 
-## 5. Terms of Service and Renewal
+## 5. Term of Office and Renewal
 
 For each role, the duration, start and end dates, renewal limit, and conditions for interruption must be determined and published before appointment. This document establishes no default duration or number.
 
@@ -206,7 +206,7 @@ This document does not replace a separate protocol for complaints, responses, re
 - [ ] A data-protection policy and retention period are approved.
 - [ ] Accessibility and non-discrimination have been assessed in practice.
 - [ ] The Persian and English versions have been checked for semantic and terminological alignment.
-- [ ] The approving authority, version, date, and scope of adoption are clear.
+- [ ] The approving authority, version, effective date, and scope of adoption are clear.
 - [ ] Independent legal review has been completed in jurisdictions where required.
 
 ## 15. Sources and Control Status
