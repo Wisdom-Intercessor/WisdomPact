@@ -1,0 +1,33 @@
+name: Validate Charter Source Integrity
+
+on:
+  pull_request:
+    paths:
+      - "charter/CHARTER.md"
+      - "charter/CHARTER-EN.md"
+      - ".github/scripts/validate-charter-rc.py"
+      - ".github/workflows/validate-charter-source.yml"
+  push:
+    branches: [main]
+    paths:
+      - "charter/CHARTER.md"
+      - "charter/CHARTER-EN.md"
+      - ".github/scripts/validate-charter-rc.py"
+      - ".github/workflows/validate-charter-source.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  source-integrity:
+    name: Source-only integrity gate
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate both Charter sources
+        run: python .github/scripts/validate-charter-rc.py --source-only
