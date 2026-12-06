@@ -1,0 +1,61 @@
+name: Publish GitHub Pages (Owner Approval Required)
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_publication:
+        description: Select PUBLISH only after reviewing the exact main-branch content
+        required: true
+        type: choice
+        options:
+          - NO
+          - PUBLISH
+        default: NO
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages-publication
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && github.actor == 'WisdomIntercessor' && inputs.confirm_publication == 'PUBLISH'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check out approved main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Build the existing repository-root Jekyll site
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./_site
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.actor == 'WisdomIntercessor' && inputs.confirm_publication == 'PUBLISH'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy approved artifact
+        id: deployment
+        uses: actions/deploy-pages@v4
