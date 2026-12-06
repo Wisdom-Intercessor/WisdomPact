@@ -12,8 +12,8 @@ It supplements WI-GOV-FRAMEWORK-004, WI-GOV-PROTOCOL-002, WI-GOV-PROTOCOL-003, W
 This method:
 - does not create or activate a reporting channel, intake system, hotline, mailbox, operational register, security operations center, response team, crisis committee or adjudicative body;
 - grants no investigative, disciplinary, arbitral, mediation, judicial, binding referral or contact authority;
-- sets no response deadline, escalation time, binding severity level, legal reporting threshold, evidentiary standard or notification obligation;
-- does not authorize collection, copying, transfer, retention or disclosure of data or evidence beyond applicable permissions and law;
+- sets no response deadline, escalation time, binding severity level, legal reporting threshold, evidentiary standard, notification obligation, definitive classification criterion or risk appetite;
+- does not authorize access to, collection, recording, monitoring, copying, transfer, retention, processing or disclosure of personal/sensitive data or evidence except under a separately established lawful basis and valid permission;
 - appoints no incident owner, response lead, evidence custodian or decision-maker.
 
 Any actual intake, data access, preservation/technical imaging, investigation, notification, referral or protective measure requires a valid structure, documented competence and delegation, necessary legal/consent basis, data-protection policy, resources and approved security controls. Until those prerequisites exist, the no-start principle remains in force. Immediate danger to life or safety should be handled through existing authorized emergency and protective services in the relevant jurisdiction; this document is not a substitute.
@@ -53,6 +53,7 @@ Record all relevant categories as multi-label classifications, with rationale:
 | Compliance and conduct | Alleged violation, contractual/policy non-compliance, conduct inconsistent with a commitment | What rule or commitment is cited, and is it applicable? |
 | Continuity and crisis | Broad disruption, loss of recoverability, critical dependency, continuity crisis | Is an essential service/function at risk of interruption? |
 | External and supply chain | Provider incident, third-party infrastructure, external dependency, cascading impact | Which external party or system is in the impact path? |
+| Environmental and physical | Physical accident, pollution, environmental damage, premises/asset harm | What physical or environmental condition is evidenced? |
 | Evidence status | Direct observation, third-party report, system data, document, indication, unknown | What is the source and limitation of current knowledge? |
 
 This taxonomy is open-ended; add a descriptive category and rationale where needed. Do not assign severity rankings, scores, thresholds or legal conclusions without approved criteria. If urgency is noted, record the observable basis rather than an invented number or level.
@@ -66,6 +67,8 @@ Consistent with WI-GOV-PROTOCOL-002, keep these routes distinct:
 5. **Urgent matter requiring specialist/legal services:** referral to existing authorized services or authorities in the relevant jurisdiction, subject to law and necessary consent/basis.
 
 A matter may simultaneously be a complaint and an operational incident or possible data breach. Preserve links between records while applying each route's separate competence, confidentiality, evidence and right-to-respond safeguards. Classification must not be used to bypass the complaint protocol or reduce the right to respond.
+
+Where a complaint concerns the founder, principal officer or the whole authority, internal review must not begin unless a pre-authorized independent fallback and valid competence route already exist; otherwise the internal stop condition in WI-GOV-PROTOCOL-002 applies. An urgent referral does not cure that competence gap.
 
 ## 7. Minimum data for recording
 Record only data necessary and proportionate to the purpose. Where unknown, mark “unknown”; never fill gaps with assumptions.
@@ -107,9 +110,10 @@ Evidence preservation may be performed only by authorized persons and systems an
 - every authorized transfer, access, copy, transformation, access restriction or deletion;
 - purpose and basis of access, confidentiality level and authorized persons/roles;
 - limitations, defects, time gaps, possible alteration/contamination and explanation;
+- contradictory, incomplete, failed and counter-hypothesis evidence; do not preserve only material supporting one account;
 - retention basis, approved period and any hold/release status.
 
-Original evidence, working copies, summaries and analysis must be distinguished. An original must not be replaced by a note or interpretation. Any transformation or extraction must be traceable to the source and an authorized method/tool. Unauthorized access, excessive collection or retention without a lawful basis is prohibited. If the chain of custody is incomplete, disclose the gap and assess its effect on reliability.
+Original evidence, working copies, summaries and analysis must be distinguished. An original must not be replaced by a note or interpretation. Any transformation or extraction must be traceable to the source and an authorized method/tool. Where a cryptographic hash is lawfully and competently recorded, treat it only as an integrity aid; a matching hash alone does not establish source authenticity, provenance, completeness or content accuracy. Unauthorized access, excessive collection or retention without a lawful basis is prohibited. If the chain of custody is incomplete, disclose the gap and assess its effect on reliability.
 
 ## 10. Confidentiality, access and protection of persons
 Access and confidentiality levels must be determined under valid data classification and policy; this method creates no new access role or level. Design principles:
@@ -137,6 +141,7 @@ This map is a conceptual referral logic, not an active workflow. Any actual refe
 | Service continuity crisis | Existing continuity/recovery plan, if actually approved and tested | This method creates no continuity plan or crisis command |
 | Immediate danger to life/safety | Existing emergency and protective services in the relevant jurisdiction | Applicable law and specialist services take precedence; this method is not a substitute |
 | Feedback or text amendment request | Existing dialogue or Charter document-control route | Must not be misclassified as a complaint |
+| Physical/environmental incident | Existing competent technical, environmental, protective or legal service, where one exists | This method creates no authority or reporting route |
 
 Before any referral, where possible and without creating dangerous delay, establish the matter, purpose, data required, competence basis, consent/legal basis, confidentiality and handoff responsibility. Transfer of sensitive data without authorization is prohibited. If the appropriate route or competence is unclear, record “referral pending/competence unclear”; do not fabricate a route or make an automatic transfer.
 
