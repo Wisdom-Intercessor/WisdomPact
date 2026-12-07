@@ -166,3 +166,24 @@ A row is complete only when all applicable gates have evidence. Unresolved rows 
 5. The English operational edition has not yet been assessed clause by clause for F-01. Bilingual parity remains NOT_ASSESSED.
 
 **F-01 status:** Partially transcribed for audit planning; all atomic rows remain UNRESOLVED pending scan verification, complete destination tracing and English parity review. The 24-position queue above remains unchanged; no release gate is passed by this preliminary text-only pass.
+
+
+## 12. F-01 English destination and preliminary parity cross-check
+
+**Operational source snapshot:** `charter/CHARTER-EN.md` on `main`, retrieved 2026-12-07. The following headings and body text were found in the English operational edition:
+
+| Persian destination | English destination heading | Text-level result |
+|---|---|---|
+| اصل ۱: کرامت زمین | Principle 1: The Dignity of the Earth | The English body contains the same three core propositions: Earth as common mother of humans/living beings/future generations; no absolute ownership; destruction/resource depletion/pollution as a violation. It also contains Articles 1–2, Clauses 1–2 and Notes 1–3 corresponding to the Persian operational structure. |
+| اصل ۲: حفاظت و پاسداری از محیط زیست | Principle 2: Protecting and Safeguarding the Environment | The English body contains biodiversity protection, development conditional on respect for Earth, deliberate/organized environmental harm, scientific criteria/bioethics/wisdom, long-term urban planning, clean technologies, digital monitoring and public participation. |
+| اصل ۳: عدالت و سهم‌بری منابع زمین | Principle 3: Justice and the Sharing of the Earth's Resources | Heading and section are present in English; full clause-level comparison remains open and must be recorded source clause by source clause. |
+
+### F-01 parity findings and limits
+
+1. At the heading and section-structure level, the English operational edition has explicit counterparts for all three Persian destination principles.
+2. For Principles 1 and 2, the extracted English body visibly follows the same sequence of numbered propositions, articles, clauses and notes as the Persian operational edition. This is a preliminary structural/text comparison, not a certified semantic equivalence review.
+3. The mother-source OCR transcription is Persian only. No independent English mother-source text has been established; English parity can therefore be checked against the Persian source meaning, not against an English original.
+4. A complete audit must still compare every atomic mother-source row with exact Persian and English destination clauses, including modality, agent, scope, conditions, exceptions, evidence, implementation and remedies.
+5. The original 107-page scanned PDF was not available among the matching Library search results in this pass. The OCR file and checksum manifest were found, but visual verification of pages 22–28 remains blocked pending access to the original PDF or page images.
+
+**F-01 status after this cross-check:** English destinations identified; preliminary structural parity observed for Principles 1–2; Principle 3 and all evidence-layer mappings remain open. No row is certified PRESERVED. Release remains **HOLD**.
