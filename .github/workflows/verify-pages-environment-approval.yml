@@ -1,0 +1,20 @@
+name: Verify Pages Environment Approval Gate
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  approval-gate:
+    name: Non-publishing approval check
+    if: github.ref == 'refs/heads/main' && github.actor == 'WisdomIntercessor'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - name: Confirm approval gate was passed
+        run: |
+          echo "The github-pages Environment approval gate was passed."
+          echo "This workflow does not build or deploy GitHub Pages."
