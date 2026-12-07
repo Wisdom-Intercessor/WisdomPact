@@ -129,3 +129,40 @@ A row is complete only when all applicable gates have evidence. Unresolved rows 
 5. Update this register in a separate reviewed PR; retain this v0.1 as the baseline.
 
 **Disposition:** This PR adds an audit instrument and a 24-position work queue only. It does not claim that clause-level comparison has been completed.
+
+
+## 11. F-01 preliminary clause-level assessment — Earth (2026-12-07)
+
+**Assessment scope:** Persian mother-source OCR pages 22–28, with page 21 treated as the section-entry/context page; current Persian operational Charter snapshot on `main`. This is a text-level preliminary assessment. The scanned PDF page images have not yet been visually checked in this pass; OCR corruption is visible in the extracted text. Therefore no row below is certified PRESERVED.
+
+**Source integrity note:** The Library copy named `Eternal-Wisdom-Global-Charter-OCR-RAW-001-107.txt` declares SHA-256 `8d75880b3ffaa3a3577b2ab99ec2a6821e22466e13b8de6d33eaa27e7b7b5e6c` in the supplied checksum manifest. The OCR file is a transcription aid, not the authoritative page image.
+
+| Atomic source ID | Mother locator | Source proposition (normalized summary; not a verbatim quotation) | Candidate Persian destination | Preliminary disposition | Evidence / unresolved check |
+|---|---|---|---|---|---|
+| M-022-01 | p.22, Earth chapter opening | Earth is framed as the common basis and mother of life, knowledge and human existence | Principle 1 heading and rationale | UNRESOLVED | Operational text retains the shared-mother concept; verify whether the source's broader ontological framing is intentionally compressed |
+| M-022-02 | p.22, Earth chapter opening | Earth is entrusted to humanity rather than treated as absolute human property | Principle 1, opening formula and clauses 1–2 | UNRESOLVED | Strong conceptual overlap; exact normative force and stewardship language need image check |
+| M-022-03 | p.22, Principle 1, item 1 | Earth is the common mother of all humans, living beings and future generations | Principle 1, item 1 | UNRESOLVED | Candidate direct correspondence; confirm OCR and exact wording against scan |
+| M-022-04 | p.22, Principle 1, item 2 | Absolute ownership is impossible; use is bounded by livelihood, work and need | Principle 1, item 2; Article 1 | UNRESOLVED | Candidate correspondence; operational Article 1 adds an explicit social-justice formula |
+| M-023-01 | p.23, Principle 1, item 3 | Destruction of Earth, resource depletion and pollution violate the rights of the mother of existence | Principle 1, item 3 | UNRESOLVED | Candidate direct correspondence |
+| M-023-02 | p.23, Principle 1, Articles 1–2 | Ownership and use are conditioned by livelihood/work/social justice, sustainability, bioethics and intergenerational justice | Principle 1, Articles 1–2 | UNRESOLVED | Compare each condition separately; do not treat the article pair as one indivisible match |
+| M-023-03 | p.23, Principle 1, clauses and notes | Damage to soil, water, air, forests and ecosystems is prohibited; unsustainable use harms future generations; environmental literacy and assessment are required | Principle 1, clauses 1–2 and notes 1–3 | UNRESOLVED | Operational edition includes circular economy, compulsory Earth literacy and legitimacy condition for projects; confirm whether each appears in mother source or is an operational addition |
+| M-023-04 | p.23, transition to next Earth principle | Human responsibility to protect animal and plant biodiversity | Principle 2, item 1 | UNRESOLVED | Candidate mapping; verify exact source-page boundary and full sentence on scan |
+| M-024-01 | p.24, environment-protection materials | Deliberate or organized environmental harm is a transgression against the Earth pillar | Principle 2, Article 1 | UNRESOLVED | Candidate direct correspondence; legal/normative force requires comparison |
+| M-024-02 | p.24, environment-protection materials | Development must accord with scientific criteria, bioethics and wisdom; long-term effects and clean technologies are emphasized | Principle 2, Article 2 and clauses/notes | UNRESOLVED | Operational text includes a century-scale planning clause and clean-energy duty; verify source wording and any added named systems |
+| M-024-03 | p.24–25, Principle 2 / Principle 3 transition | Public participation in environmental protection is both a right and a duty | Principle 2, note 2 (candidate) | UNRESOLVED | Check whether source placement is Principle 2 or a later subheading |
+| M-025-01 | p.25, Principle 3 | People have equal rights to benefit from life-sustaining Earth resources | Principle 3, item 1 | UNRESOLVED | Candidate correspondence; check whether operational scope preserves all beneficiaries |
+| M-025-02 | p.25, Principle 3 | No government or class may monopolize natural resources | Principle 3, item 2; Article 2 | UNRESOLVED | Candidate correspondence; compare exceptions and enforcement |
+| M-025-03 | p.25, Principle 3, Articles/clauses/notes | Resource distribution is based on livelihood, social justice and future generations; monopolization and resource destruction are condemned | Principle 3, Articles, clauses and notes | UNRESOLVED | Compare each duty and future-generation claim independently; exact OCR on page 25 is imperfect |
+| M-026-01 | p.26, scientific and religious evidence | Scientific, ecological and religious materials are cited to support Earth stewardship | Principle 1–3 rationale and/or appendices | UNRESOLVED | Evidence placement is not yet traced; operational text may relocate or compress source evidence |
+| M-027-01 | p.27, philosophical and religious evidence | East Asian, Greek, Islamic and illuminationist philosophical references support human–Earth interdependence | Principle 1–3 rationale and/or appendices | UNRESOLVED | No destination assigned until evidence sections are searched in both operational editions |
+| M-028-01 | p.28, literary and historical evidence | Literary and historical examples support the Earth–human relationship and consequences of ecological destruction | Principle 1–3 rationale and/or appendices | UNRESOLVED | Evidence trace remains open; quotations and historical claims require source-image and citation review |
+
+### F-01 preliminary findings
+
+1. The operational Persian Charter has a clear structural destination for the three Earth principles: Principle 1 (Earth dignity), Principle 2 (environmental protection) and Principle 3 (justice in sharing Earth's resources). This confirms a structural mapping, not clause-level equivalence.
+2. The operational Principle 1 contains additional implementation language, including circular resource use, mandatory Earth-literacy education and a legitimacy condition for projects lacking wisdom-centered environmental assessment. Each must be classified as PRESERVED, REWRITTEN or ADDED only after direct source comparison.
+3. The mother source includes scientific, religious, philosophical, literary and historical support on pages 25–28. A principle-only comparison would miss this evidentiary layer; its operational destination is still unverified.
+4. OCR contains recognition errors and damaged words. Any final disposition requires inspection of the original PDF page images and a human transcription check.
+5. The English operational edition has not yet been assessed clause by clause for F-01. Bilingual parity remains NOT_ASSESSED.
+
+**F-01 status:** Partially transcribed for audit planning; all atomic rows remain UNRESOLVED pending scan verification, complete destination tracing and English parity review. The 24-position queue above remains unchanged; no release gate is passed by this preliminary text-only pass.
