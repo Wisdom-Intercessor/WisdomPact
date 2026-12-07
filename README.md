@@ -1,141 +1,80 @@
-# WisdomPact
+# منشور حکمت جاویدان | Eternal Wisdom Charter (WisdomPact)
 
-<p align="center">
-  <img src="media/logo/WisdomPact_Logo.png" width="220" alt="WisdomPact Logo">
-</p>
-
-<h3 align="center">
-WisdomPact — Foundational Pact of WisdomIntercessor
-</h3>
-
-<p align="center">
-A foundational, open and evolving framework for WisdomIntercessor
-</p>
+**نام مخزن / Repository:** [Wisdom-Intercessor/WisdomPact](https://github.com/Wisdom-Intercessor/WisdomPact)  
+**وضعیت / Status:** مخزن عمومی؛ نامزد انتشار (RC) در وضعیت **HOLD** است. / Public repository; the release candidate remains **HOLD**.  
+**زبان‌ها / Languages:** فارسی و انگلیسی، با ساختار و معنای موازی. / Persian and English, maintained in parallel structure and meaning.
 
 ---
 
-## Live project bridge
+## معرفی | About
 
-**Public website:** https://wisdomintercessor.com  
-**GitHub organization:** https://github.com/Wisdom-Intercessor  
-**Master repository:** https://github.com/Wisdom-Intercessor/WisdomPact  
-**Website ↔ GitHub bridge:** https://wisdomintercessor.com/github-wisdom-bridge/
+**فارسی:** WisdomPact مخزن مرجع «منشور حکمت جاویدان» در اکوسیستم Wisdom Intercessor است. این مخزن اصول، تعهدات، اسناد منشور، پیوست‌ها، سوابق بازبینی و تغییرات نسخه‌ای منشور را نگهداری می‌کند. WisdomPact نام پروژه مادر یا جایگزین Wisdom Intercessor نیست.
 
-The website is the public publication and participant-facing surface. GitHub is the controlled source, documentation, architecture and development surface. The bridge page on the website provides a public entry point to the controlled GitHub sources; this README provides the reciprocal path back to the live website.
+**English:** WisdomPact is the source repository for the **Eternal Wisdom Charter** within the Wisdom Intercessor ecosystem. It maintains the Charter's principles, commitments, source documents, annexes, review records, and version history. WisdomPact is not the name of the parent project and does not replace Wisdom Intercessor.
 
-This relationship is intentionally a **controlled bridge**, not an assumption that every GitHub commit is automatically published to production. Publication remains a separate action and approval boundary.
+## هدف و دامنه | Purpose and Scope
 
-## About
+**فارسی:** منشور چارچوبی باز برای صورت‌بندی اصول مشترک، راهنمایی تصمیم‌ها و ارزیابی کنش مسئولانه است. متن‌ها و پیشنهادها باید در برابر شواهد، نقد، گفت‌وگو، دیدگاه‌های متکثر و بازنگری مستند گشوده باشند. وجود یک سند در مخزن به‌تنهایی به معنای تصویب آن نیست.
 
-**WisdomIntercessor** is the master name of the project, website, and ecosystem.
+**English:** The Charter is an open framework for articulating shared principles, guiding decisions, and evaluating responsible action. Its texts and proposals remain open to evidence, criticism, dialogue, plural perspectives, and documented revision. The presence of a document in this repository does not, by itself, mean that the document has been approved.
 
-**WisdomPact (پیمان حکمت)** is the foundational pact and documentation domain within the WisdomIntercessor architecture. It is not a replacement name for the master project.
+## اسناد مرجع | Canonical Charter Documents
 
-The pact is intended to remain open to critique, revision, clarification, and documented improvement. No draft document in this repository should be treated as absolute or irreversible truth.
+- [متن فارسی منشور / Persian Charter](charter/CHARTER.md)
+- [متن انگلیسی منشور / English Charter](charter/CHARTER-EN.md)
 
-## Foundational documents and control hierarchy
+**فارسی:** وضعیت هر سند باید از روی متن، سابقه بازبینی و تصمیم صریح مربوط به همان سند تعیین شود. پیش‌نویس، پیشنهاد، سند در حال بررسی و نسخه مصوب نباید با یکدیگر اشتباه گرفته شوند.
 
-The controlled source hierarchy is:
+**English:** The status of each document must be determined from its content, review history, and an explicit decision concerning that document. Drafts, proposals, documents under review, and approved versions must remain clearly distinguishable.
 
-**Wisdom Pact / Eternal Wisdom Charter**  
-→ **WI-MW-001 — Master Whitepaper**  
-→ **WI-MR-001 — Master Registry Specification**  
-→ **WI-MR-002 — Master Registry**  
-→ **WI-MA-001 — Master Architecture Specification**  
-→ **Domain / Technical Specifications**  
-→ **Implementation / Operational Documents**
+## قلمروها و درگاه | Realms and Gateway
 
-The distinction is mandatory:
+**فارسی:** منشور بر سه قلمرو مفهومی و به‌هم‌پیوسته راهنمایی می‌کند:
 
-- WI-MR-001 defines how the Registry is governed and structured.
-- WI-MR-002 is the controlled Registry instance containing registered entities.
-- WI-MA-001 defines architecture, placement and relationships from that controlled baseline.
+- **Wis — قلمرو درونی:** انسان، خودشناسی، شناخت، وجدان، حقوق، مسئولیت و عاملیت فردی.
+- **Dom — قلمرو پیونددهنده:** روابط، جوامع، نهادها، دانش، اقتصاد، حکمرانی، قانون، فرهنگ و زیرساخت‌های ارتباطی.
+- **Land — قلمرو بیرونی:** زمین، طبیعت، زیست‌بوم‌ها، منابع، زمان، فضا و کیهان.
 
-See also:
-- `docs/review/WI-DR-001-Document-Architecture-Technical-Legal-Review-v1.0.md`
-- `docs/architecture/Site-Master-Structure-and-Page-Template-Specification.md`
+**WisdomLand** درگاه ورود و راه‌یابی به این سه قلمرو است، نه قلمرو چهارم. این مدل مفهومی و تجربه‌ای را نباید با لایه‌های منطقی یا سامانه‌های عملیاتی اکوسیستم یکی دانست.
 
-## Mission
+**English:** The Charter provides guidance across three interconnected conceptual realms:
 
-The project is organized around the principle of **آزادی حکمت برای همه** — freedom of wisdom for everyone.
+- **Wis — Inner Realm:** the human being, self-knowledge, cognition, conscience, rights, responsibilities, and personal agency.
+- **Dom — Connecting Realm:** relationships, communities, institutions, knowledge, economy, governance, law, culture, and communication infrastructure.
+- **Land — Outer Realm:** Earth, nature, ecosystems, resources, time, space, and the cosmos.
 
-## Experience architecture
+**WisdomLand** is the gateway for entering and navigating these three realms, not a fourth realm. This conceptual and experiential model must not be conflated with the ecosystem's logical layers or operational systems.
 
-The public website preserves the three-realm philosophy and the established **Wis / Dom / Land** page sequence, entered through **WisdomLand**.
+## مشارکت و خرد جمعی | Participation and Collective Wisdom
 
-- **WisdomLand — Gateway:** the unified entry portal, orientation point and access path to the Charter and all three realms. It is not a fourth realm.
-- **Wis — عالم درونی / Inner Realm:** the human being, identity, self-knowledge, cognition, wisdom, conscience, rights, responsibilities and personal agency.
-- **Dom — عالم پیونددهنده / Connecting Realm:** relationships, communities, knowledge exchange, networks, institutions, economy, governance, law, culture and digital/technical infrastructure.
-- **Land — عالم بیرونی / Outer Realm:** Earth, nature, living systems, environment, geography, resources, time, space and the wider cosmos.
+**فارسی:** مسیر توسعه منشور باید امکان پیشنهاد، نقد، بازبینی، اصلاح، گفت‌وگو و ثبت دلایل تصمیم‌ها را فراهم کند. هر سازوکار مشارکتی، رأی‌گیری یا پاداش‌دهی که هنوز تصویب و پیاده‌سازی نشده است، باید صریحاً «پیشنهادی» یا «در حال طراحی» برچسب بخورد. این README هیچ سامانه مالی، توکنی، رأی‌گیری یا خدمت تولیدی را فعال یا مجاز نمی‌کند.
 
-The three realms are interdependent: **Wis ↔ Dom ↔ Land**. The human being is the conscious participant; Dom mediates relationships and collective systems; Land is the outer world in which life and action take place.
+**English:** Charter development should support proposals, criticism, review, amendment, dialogue, and recorded decision rationales. Any participation, voting, or reward mechanism that has not been approved and implemented must be explicitly labeled as **proposed** or **under design**. This README does not activate or authorize any financial, token, voting, or production service.
 
-The **Eternal Wisdom Charter** guides reflection, decisions and responsible action across all three realms. It remains open to evidence, critique, pluralism and revision; it is not an instrument of coercion or a claim of infallibility.
+## رابطه با WisdomCore | Relationship to WisdomCore
 
-This conceptual/page model must remain distinct from:
-- **Layer 0 + 8:** the logical ecosystem architecture;
-- **WisdomCore:** the cross-ecosystem core and operational capabilities;
-- **WisdomSpace:** participant workspace and personal presence;
-- **Wisdom Tree and WQIE:** taxonomy and cross-domain relation analysis.
+**فارسی:** WisdomCore مرجع معماری مشترک اکوسیستم، استانداردها، مرزبندی سامانه‌ها، ثبت معماری و کنترل تغییرات میان‌مخزنی است. WisdomPact مرجع محتوای منشور در دامنه خود باقی می‌ماند. این مخزن باید به اسناد معماری WisdomCore ارجاع دهد و از بازتولید یا تصاحب نقش معماری کلان آن خودداری کند.
 
-See:
-- `docs/architecture/WI-UX-003-Wis-Dom-Land-Three-Realms-and-WisdomLand-Gateway.md`
-- `docs/architecture/Site-Master-Structure-and-Page-Template-Specification.md`
-- `docs/architecture/WI-MA-002-Final-Experience-and-Site-Architecture.md`
+**English:** WisdomCore is the shared architecture authority for ecosystem-wide standards, system boundaries, architecture records, and cross-repository change control. WisdomPact remains the source of Charter content within its own scope. This repository should reference WisdomCore architecture documents rather than reproduce or assume its ecosystem-wide architecture role.
 
-The new WI-UX-003 document establishes the Wis/Dom/Land page model and supersedes earlier site-page mappings only where they conflict. It does not erase the prior experience architecture or logical layers.
-
-## Charter-centered participation architecture
-
-The Charter is intended to guide an interactive environment for collective wisdom and responsible action. The proposed operational model connects participant identity, knowledge creation, research, criticism, collaboration, deliberation, practical projects and transparent recognition while preserving the Charter's rights and safeguards.
-
-- `docs/architecture/WI-CA-001-Charter-Centered-Collective-Wisdom-and-Action-Architecture.md` — proposed system-wide architecture.
-- `charter/annexes/ANNEX-Participation-Collective-Wisdom-and-Shared-Action.md` — proposed Charter annex for participation, collective decisions, attribution, privacy and rewards.
-
-These documents are proposals for review. They do not amend the approved Charter or activate financial, token, voting or production systems.
-
-## Ecosystem architecture
-
-The logical architecture remains Layer 0 plus eight principal layers:
-
-- Layer 0 — WisdomCore
-- Layer 1 — WisdomNetwork
-- Layer 2 — WisdomChain
-- Layer 3 — WisdomTreasury
-- Layer 4 — WisdomKnowledge
-- Layer 5 — WisdomGuard
-- Layer 6 — Wisdom Governance & Justice
-- Layer 7 — WisdomLife & Health
-- Layer 8 — Wisdom of Existence & Time
-
-These are logical architectural boundaries. They do not automatically imply separate applications, databases, tokens or deployed services.
-
-## Review baseline
-
-A formal review of the existing architecture was added on 2026-10-05. Its purpose is reconciliation of technical, legal, scientific/epistemic and document-control gaps, not expansion of the architecture.
-
-The highest-priority corrections are: canonical document hierarchy, terminology normalization, status semantics, mapping of realms/spaces/layers, normative status of Charter/Pact/Manifesto, privacy/controller model, participation terms, licensing, moderation/appeal, accessibility, security evidence and jurisdictional/legal boundaries.
-
-## Technical and publication boundary
-
-GitHub is used for controlled source and documentation.
-
-The public website is a separate publication surface. A GitHub commit does not by itself mean website publication, production deployment, approval of a document, token/wallet deployment, financial activity or governance activation.
-
-**WisdomIntercessor / WisdomPact**
-
-
-## Repository classification and architecture links
-- **Repository class:** Foundational charter and pact.
-- **Parent:** Wisdom Ecosystem, governed by [WisdomCore](https://github.com/Wisdom-Intercessor/WisdomCore).
-- **Purpose:** Normative principles, pact text, and foundational commitments; source authority must be preserved.
-- **Central registry:** [WI-GOV-REPO-001 — Repository Registry](https://github.com/Wisdom-Intercessor/WisdomCore/blob/main/docs/REPOSITORY-REGISTRY.md).
-- **Naming and lifecycle rules:** [WI-GOV-REPO-002](https://github.com/Wisdom-Intercessor/WisdomCore/blob/main/docs/REPOSITORY-NAMING-AND-GOVERNANCE.md).
-
-### Related repositories and shared interfaces
 - [WisdomCore](https://github.com/Wisdom-Intercessor/WisdomCore)
-- [Eternal-Wisdom-Foundation](https://github.com/Wisdom-Intercessor/Eternal-Wisdom-Foundation)
-- [Wisdom-Iran](https://github.com/Wisdom-Intercessor/Wisdom-Iran)
-- [WisdomGovernance](https://github.com/WisdomIntercessor/WisdomGovernance)
+- [Wisdom Intercessor GitHub organization](https://github.com/Wisdom-Intercessor)
 
-Related repositories are architectural dependencies or sources, not subordinate repositories. Repository ownership and authority remain with their recorded owners.
+## مرز انتشار و اعتبار | Publication and Authority Boundary
+
+**فارسی:** GitHub محل نگهداری کنترل‌شده منابع و تاریخچه توسعه است؛ وب‌سایت سطح انتشار عمومی جداگانه‌ای دارد. ادغام یک commit یا PR به‌تنهایی به معنای تصویب منشور، انتشار در وب‌سایت، استقرار عملیاتی یا فعال‌شدن حکمرانی نیست. انتشار و هر تغییر در محیط زنده تابع تأیید جداگانه است.
+
+**English:** GitHub is the controlled source and development-history environment; the website is a separate public publication surface. Merging a commit or pull request does not, by itself, approve the Charter, publish it on the website, deploy an operational service, or activate governance. Publication and any live-environment change require separate approval.
+
+- وب‌سایت / Website: https://wisdomintercessor.com
+- پل ارتباطی وب‌سایت و GitHub / Website–GitHub bridge: https://wisdomintercessor.com/github-wisdom-bridge/
+
+## مشارکت در مخزن | Contributing
+
+**فارسی:** هر مشارکت باید دامنه، دلیل، شواهد یا منابع، اثر احتمالی، وضعیت پیشنهادی و پیوند به اسناد مرتبط را روشن کند. تغییرات محتوای منشور باید قابل ردیابی و بازبینی باشند و نباید وضعیت تصویب یا اجماع را بدون مدرک القا کنند.
+
+**English:** Each contribution should state its scope, rationale, evidence or sources, potential impact, proposed status, and links to related documents. Changes to Charter content must be traceable and reviewable and must not imply approval or consensus without evidence.
+
+---
+
+**اصل راهنما / Guiding principle:** آزادی حکمت برای همه — **Freedom of Wisdom for Everyone**.
