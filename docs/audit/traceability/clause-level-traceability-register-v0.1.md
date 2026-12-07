@@ -187,3 +187,31 @@ A row is complete only when all applicable gates have evidence. Unresolved rows 
 5. The original 107-page scanned PDF was not available among the matching Library search results in this pass. The OCR file and checksum manifest were found, but visual verification of pages 22–28 remains blocked pending access to the original PDF or page images.
 
 **F-01 status after this cross-check:** English destinations identified; preliminary structural parity observed for Principles 1–2; Principle 3 and all evidence-layer mappings remain open. No row is certified PRESERVED. Release remains **HOLD**.
+
+
+## 13. F-01 Principle 3 bilingual clause-level destination cross-check
+
+**Scope:** Operational Persian and English editions on the post-#177 `main` snapshot. Persian source locator: mother-source OCR page 25. This section completes the English destination lookup for Principle 3 and decomposes the previously grouped M-025-03 candidate into separately reviewable sub-items. It is a text-level cross-check only.
+
+**Operational snapshots:** Persian `charter/CHARTER.md`, blob `169c5efcf444670ad7290a75a7514411a941fa5b`; English `charter/CHARTER-EN.md`, blob `e485e811a69c743d9128779851c73ae547dd1343`. Line numbers below refer only to these snapshots.
+
+| Mother-source locator / atomic ID | Persian operational destination | English operational destination | Text-level parity observation | Disposition |
+|---|---|---|---|---|
+| p.25, Principle 3 heading and motto | `CHARTER.md` lines 364–365 | `CHARTER-EN.md` lines 424–425 | Both frame Earth's bounty as belonging to all generations rather than one class. | UNRESOLVED |
+| M-025-01 — Principle 3, item 1 | `CHARTER.md` line 366 | `CHARTER-EN.md` line 426 | Equal entitlement of all human beings to benefit from life-sustaining resources is present in both editions. | UNRESOLVED |
+| M-025-02 — Principle 3, item 2 | `CHARTER.md` line 367 | `CHARTER-EN.md` line 427 | The prohibition on a state or class monopolizing natural resources is present in both editions. | UNRESOLVED |
+| M-025-03a — Article 1 | `CHARTER.md` lines 368–369 | `CHARTER-EN.md` line 428 | Both list need, livelihood share, social justice and future-generation benefit as distribution criteria. The phrase “سهم زیست / share of livelihood” needs terminology review. | UNRESOLVED |
+| M-025-03b — Article 2 | `CHARTER.md` line 370 | `CHARTER-EN.md` line 429 | Both state that resource monopoly in any form violates justice and wisdom. | UNRESOLVED |
+| M-025-03c — Clause 1 | `CHARTER.md` line 371 | `CHARTER-EN.md` line 430 | Both retain the historical proposition that just management of Earth is associated with durable and flourishing civilizations. The underlying historical claim and citations remain unverified. | UNRESOLVED |
+| M-025-03d — Clause 2 | `CHARTER.md` line 372 | `CHARTER-EN.md` line 431 | Both refer to religious and mystical texts as supporting justice on Earth and ethical resource use. | UNRESOLVED |
+| M-025-03e — Note 1 | `CHARTER.md` line 373 | `CHARTER-EN.md` line 432 | Both assign future generations a “time-bound right of ownership” over resources. The legal/philosophical meaning of this formulation requires human interpretation; parity of wording does not validate the concept. | UNRESOLVED |
+| M-025-03f — Note 2 | `CHARTER.md` line 374 | `CHARTER-EN.md` line 433 | Both characterize destruction of future resources as a betrayal of humanity and contrary to wisdom. | UNRESOLVED |
+
+### Principle 3 findings and limits
+
+1. Exact operational destinations are now identified for the heading, motto, two numbered propositions, two articles, two clauses and two notes in both languages.
+2. The visible Persian and English operational texts follow the same sequence and preserve the same principal agents, objects and stated conditions at this text-comparison level.
+3. This does not establish that any of these clauses was preserved from the mother source. The source scan for pages 22–28 remains unavailable in the Library results; OCR page 25 is imperfect and cannot satisfy the visual source-verification gate.
+4. The source-to-operational mapping, normative force, exceptions, evidence, implementation, remedies and the “time-bound right of ownership” formulation remain open for substantive review.
+5. The evidence layer on mother-source pages 26–28 has not been mapped to exact Persian and English destinations. No evidence item is certified retained or adequately cited.
+6. No row is promoted to `PRESERVED`; all F-01 rows remain `UNRESOLVED`. No Charter wording is changed. Release remains **HOLD**.
