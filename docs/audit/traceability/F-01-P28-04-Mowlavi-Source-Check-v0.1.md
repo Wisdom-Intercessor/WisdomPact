@@ -20,9 +20,9 @@ Searches of the indexed text of the *Mathnawi* did not locate this exact wording
 Two thematically adjacent passages were identified, but neither verifies the fragment:
 
 - *Mathnawi*, Book 3, section 212, contains the lines «آسمان گوید زمین را مرحبا» and «پس زمین و چرخ را دان هوشمند». This passage develops a reciprocal relationship between earth and heaven and concludes by describing their activity as intelligent. It does not contain the mother-source wording.  
-  Source: https://ganjoor.net/moulavi/masnavi/daftar3/sh212
+  Source: https://ivajeh.ir/ganjine/Rumi/masnavi/daftar3/8391
 - *Mathnawi*, Book 1, section 98, includes «گر در افتد در زمین و آسمان / زهره هاشان آب گردد در زمان». This is a different passage and does not establish the wording attributed on page 28.  
-  Source: https://ganjoor.net/moulavi/masnavi/daftar1/sh98
+  Source: https://ivajeh.ir/ganjine/Rumi/masnavi/daftar1/7990
 
 These are contextual parallels only, not source matches. A thematic resemblance must not be converted into a direct attribution.
 
