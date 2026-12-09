@@ -254,3 +254,103 @@ A row is complete only when all applicable gates have evidence. Unresolved rows 
 4. No quotation is certified authentic, correctly attributed, accurately translated or contextually faithful by this OCR-only pass. No scientific or historical proposition is validated.
 5. Required next evidence work: visually inspect source pages 26–28; repair OCR and proper names; identify primary editions/translations; search the complete operational appendices and references in both languages; then decide for each atomic row whether it is PRESERVED, REWRITTEN, RELOCATED, OMITTED or ADDED, with evidence.
 6. All E-026 through E-028 rows remain **UNRESOLVED**. No Charter text is changed. No row is promoted to `PRESERVED`. WisdomPact RC remains **HOLD**.
+
+
+## 14. F-01 status synchronization after visual verification and bilingual text inspection (2026-12-09)
+
+**Supersedes only the outdated process-status statements in Sections 11–12.** The original preliminary assessment is retained as historical audit history; its earlier statement that the scan had not been visually checked is no longer the current status.
+
+### 14.1 Evidence and snapshots
+
+- Mother-source scan pages 22–28 were visually inspected and recorded in [F-01 Earth Scan Visual Verification v0.1](F-01-Earth-Scan-Visual-Verification-v0.1.md), merged through PR #180.
+- Operational Persian snapshot: `charter/CHARTER.md`, blob `169c5efcf444670ad7290a75a7514411a941fa5b`.
+- Operational English snapshot: `charter/CHARTER-EN.md`, blob `e485e811a69c743d9128779851c73ae547dd1343`.
+- The Persian source is the mother-source comparison baseline. The English edition is checked against the same source through the Persian operational clause structure; it is not an independently verified English mother source.
+
+### 14.2 Updated clause-level crosswalk — M-022 to M-025
+
+| Source ID | Visually verified source proposition | Persian operational destination | English operational destination | Text-level bilingual observation | Current disposition |
+|---|---|---|---|---|---|
+| M-022-01 | p.22 opening frames Earth as a common basis/mother of life, knowledge and human existence. | Principle 1 heading/rationale; Part III, Seven Pillars | Principle 1 heading/rationale; Part III, Seven Pillars | Both editions state Earth as common mother and rights-holder/trustee relationship. The wider source framing of knowledge and human existence is not demonstrably retained in full. | UNRESOLVED — scope/compression review |
+| M-022-02 | p.22 frames Earth as entrusted to humanity, not absolute human property. | Principle 1 opening formula; items 2; Article 1 | Principle 1 opening formula; items 2; Article 1 | Both editions state “the human being is its trustee,” deny absolute ownership and bound use by livelihood/labor/need. | UNRESOLVED — source nuance and normative force |
+| M-022-03 | p.22, Principle 1 item 1: Earth as common mother of humans, living beings and future generations. | Principle 1, item 1 | Principle 1, item 1 | The Persian and English operational clauses have matching beneficiary groups and proposition. | UNRESOLVED — final source-to-clause sign-off |
+| M-022-04 | p.22, Principle 1 item 2: no absolute ownership; use bounded by livelihood, work and need. | Principle 1, item 2; Article 1 | Principle 1, item 2; Article 1 | Both operational editions preserve the stated limits and add/clarify the “share of livelihood + share of labor + social justice” formula. | UNRESOLVED — classify formula against source wording |
+| M-023-01 | p.23, Principle 1 item 3: destruction, resource depletion and pollution violate Earth’s rights. | Principle 1, item 3 | Principle 1, item 3 | Persian and English clauses are textually aligned in their three-part scope and normative characterization. | UNRESOLVED — final source-to-clause sign-off |
+| M-023-02 | p.23, Articles 1–2: ownership/use conditions include livelihood/work/social justice, sustainability, bioethics and intergenerational justice. | Principle 1, Articles 1–2 | Principle 1, Articles 1–2 | The two operational editions match on the visible conditions; each condition must remain separately traceable. | UNRESOLVED — atomic condition check |
+| M-023-03 | p.23 clauses/notes: protection of soil, water, air, forests and ecosystems; future-generation protection; circular resource use, Earth literacy and environmental assessment. | Principle 1, Clauses 1–2 and Notes 1–3 | Principle 1, Clauses 1–2 and Notes 1–3 | The Persian and English operational texts contain corresponding clauses and notes. The scan confirms the general presence of the source notes; exact clause-by-clause wording and any additions still need a controlled source transcription. | UNRESOLVED — atomic note/condition check |
+| M-023-04 | p.23 transition into biodiversity protection. | Principle 2, item 1 | Principle 2, item 1 | Both editions assign responsibility to preserve animal and plant biodiversity. | UNRESOLVED — source boundary and exact scope |
+| M-024-01 | p.24: deliberate or organized environmental harm is a transgression against the Earth pillar. | Principle 2, Article 1 | Principle 2, Article 1 | The two operational editions carry the same deliberate/organized harm test and Earth-pillar characterization. | UNRESOLVED — legal force and remedy |
+| M-024-02 | p.24: development must align with scientific criteria, bioethics and wisdom; long-term planning and clean technologies are included. | Principle 2, Article 2; Clauses 1–2 | Principle 2, Article 2; Clauses 1–2 | Both editions include the scientific/bioethical/wisdom criteria, hundred-year urban-planning horizon and clean-technology duty. | UNRESOLVED — compare each condition and implementation duty |
+| M-024-03 | p.24: public participation in environmental protection is a right and duty. | Principle 2, Note 2 | Principle 2, Note 2 | Matching right-and-duty formulation appears in both operational editions. | UNRESOLVED — source locator and accountability |
+| M-025-01 | p.25: all people have equal rights to benefit from life-sustaining Earth resources. | Principle 3, item 1 | Principle 3, item 1 | The Persian and English operational clauses match at text level. | UNRESOLVED — beneficiary/scope sign-off |
+| M-025-02 | p.25: no government or class may monopolize natural resources. | Principle 3, item 2; Article 2 | Principle 3, item 2; Article 2 | Both editions reject state/class monopoly and monopoly in any form. | UNRESOLVED — exception/enforcement check |
+| M-025-03 | p.25: distribution by livelihood/social justice/future generations; condemnation of monopoly/resource destruction; historical and religious/ethical support; future-generation resource rights. | Principle 3, Article 1–2; Clauses 1–2; Notes 1–2 | Principle 3, Article 1–2; Clauses 1–2; Notes 1–2 | Both operational editions contain the same structure and substantially corresponding wording. Source claims and the “time-bound right of ownership” concept require separate interpretation and evidence review. | UNRESOLVED — atomic interpretation/evidence review |
+
+### 14.3 Findings and limitations
+
+1. The visual-source gate for pages 22–28 is complete as recorded in PR #180. The earlier “scan not yet visually checked” statement in Section 11 is historical, not current.
+2. A first text-level bilingual pass now exists for all listed F-01 normative rows M-022-01 through M-025-03. Persian and English operational clauses are structurally aligned and mostly closely worded for Principles 1–3.
+3. Structural and text-level alignment do not establish semantic equivalence with the mother source. The broader Earth opening frame, the precise force of stewardship/ownership, the additional operational notes, future-generation “time-bound ownership,” and remedies remain unresolved.
+4. The source-to-operational disposition for every M-022–M-025 row remains `UNRESOLVED`. No row is promoted to `PRESERVED`, `MERGED`, `SPLIT`, `MOVED` or `REWRITTEN` in this synchronization.
+5. The evidence rows E-026 to E-028 remain open for bibliographic/source verification and destination tracing. The visual scan confirms their presence in the mother source, not their factual validity or quotation authenticity.
+6. No Charter text, release artifact, Pages setting, deployment, DNS or hosting configuration is changed by this register update.
+
+### 14.4 Next controlled actions
+
+1. Create a source-transcription sheet for each atomic item M-022 through M-025, retaining the exact scanned Persian wording and a page-image locator.
+2. Resolve the specific open issues in 14.3 with evidence and independent review before assigning any final disposition.
+3. Continue the E-026–E-028 evidence register: identify exact report/work/edition and citation, then verify the operational destination in both languages.
+4. Keep WisdomPact RC at **HOLD** until all applicable review gates and explicit owner approval are complete.
+
+---
+
+## ۱۴. همگام‌سازی وضعیت F-01 پس از مشاهده تصویری و مقابله دوزبانه — ۲۰۲۶-۱۲-۰۹
+
+**این بخش فقط گزاره‌های قدیمیِ مربوط به وضعیت فرایند در بخش‌های ۱۱ و ۱۲ را به‌روزرسانی می‌کند.** ارزیابی اولیه برای حفظ سابقه ممیزی باقی می‌ماند؛ اما عبارت قدیمی مبنی بر بررسی‌نشدن تصویر اسکن، دیگر وضعیت جاری نیست.
+
+### ۱۴.۱ شواهد و نسخه‌های مبنا
+
+- صفحات ۲۲ تا ۲۸ اسکن منبع مادر مستقیماً مشاهده و در گزارش [F-01 Earth Scan Visual Verification v0.1](F-01-Earth-Scan-Visual-Verification-v0.1.md) ثبت شده‌اند؛ گزارش از طریق PR #180 ادغام شده است.
+- نسخه فارسی عملیاتی: `charter/CHARTER.md`، شناسه blob برابر `169c5efcf444670ad7290a75a7514411a941fa5b`.
+- نسخه انگلیسی عملیاتی: `charter/CHARTER-EN.md`، شناسه blob برابر `e485e811a69c743d9128779851c73ae547dd1343`.
+- متن فارسی مبنای مقایسه با منبع مادر است. نسخه انگلیسی از طریق شناسه‌های بندهای عملیاتی فارسی با همان منبع سنجیده می‌شود؛ منبع مادر مستقل انگلیسی در این ممیزی احراز نشده است.
+
+### ۱۴.۲ جدول به‌روزشده تطبیق بندها — M-022 تا M-025
+
+| شناسه منبع | گزاره منبع که حضور آن در تصویر تأیید شده | مقصد فارسی عملیاتی | مقصد انگلیسی عملیاتی | مشاهده دوزبانه در سطح متن | وضعیت جاری |
+|---|---|---|---|---|---|
+| M-022-01 | صفحه ۲۲: مقدمه، زمین را بستر/مادر مشترک حیات، شناخت و وجود انسان معرفی می‌کند. | اصل ۱، عنوان و توجیه؛ بخش سوم، ارکان هفت‌گانه | Principle 1، عنوان و توجیه؛ Part III، Seven Pillars | هر دو نسخه زمین را مادر مشترک و انسان را امانتدار معرفی می‌کنند؛ اما حفظ کامل چارچوب گسترده‌تر شناخت و وجود در متن منبع احراز نشده است. | UNRESOLVED — بررسی دامنه و فشرده‌سازی |
+| M-022-02 | صفحه ۲۲: زمین به انسان سپرده شده و ملک مطلق انسان نیست. | اصل ۱، گزاره آغازین؛ بند ۲؛ ماده ۱ | Principle 1، opening formula؛ item 2؛ Article 1 | هر دو نسخه انسان را امانتدار می‌دانند، مالکیت مطلق را رد می‌کنند و بهره‌مندی را به زیست/معیشت، کار و نیاز محدود می‌کنند. | UNRESOLVED — ظرایف منبع و وجه هنجاری |
+| M-022-03 | صفحه ۲۲، بند ۱ اصل اول: زمین مادر مشترک انسان‌ها، موجودات زنده و نسل‌های آینده است. | اصل ۱، بند ۱ | Principle 1، item 1 | گروه‌های بهره‌مند و گزاره اصلی در دو نسخه عملیاتی متناظرند. | UNRESOLVED — تأیید نهایی تطبیق منبع و بند |
+| M-022-04 | صفحه ۲۲، بند ۲ اصل اول: مالکیت مطلق ممکن نیست و بهره‌مندی به زیست، کار و نیاز محدود است. | اصل ۱، بند ۲؛ ماده ۱ | Principle 1، item 2; Article 1 | هر دو نسخه حدود بهره‌مندی را حفظ و فرمول «سهم زیست + سهم کار + عدالت اجتماعی» را تصریح/تکمیل می‌کنند. | UNRESOLVED — تعیین نسبت فرمول با عبارت منبع |
+| M-023-01 | صفحه ۲۳، بند ۳ اصل اول: تخریب زمین، نابودی منابع و آلودگی تجاوز به حقوق زمین است. | اصل ۱، بند ۳ | Principle 1، item 3 | سه‌گانه موضوعی و وصف هنجاری در دو نسخه هم‌تراز است. | UNRESOLVED — تأیید نهایی تطبیق منبع و بند |
+| M-023-02 | صفحه ۲۳، مواد ۱ و ۲: مالکیت/بهره‌برداری به زیست، کار، عدالت اجتماعی، پایداری، اخلاق زیستی و عدالت بین‌نسلی مشروط است. | اصل ۱، مواد ۱ و ۲ | Principle 1، Articles 1–2 | شروط قابل مشاهده در هر دو نسخه عملیاتی متناظرند؛ هر شرط باید جداگانه ردیابی شود. | UNRESOLVED — بررسی اتمی شروط |
+| M-023-03 | صفحه ۲۳، بندها و تبصره‌ها: حفاظت از خاک، آب، هوا، جنگل و زیست‌بوم؛ حمایت از نسل‌های آینده؛ بازچرخانی منابع، سواد زمین و ارزیابی محیط‌زیستی. | اصل ۱، بندهای ۱ و ۲ و تبصره‌های ۱ تا ۳ | Principle 1، Clauses 1–2 and Notes 1–3 | بندها و تبصره‌های متناظر در هر دو نسخه وجود دارند. اسکن حضور کلی یادداشت‌های منبع را تأیید می‌کند؛ تطبیق دقیق عبارت‌به‌عبارت و تشخیص افزوده‌ها هنوز به رونویسی کنترل‌شده نیاز دارد. | UNRESOLVED — بررسی اتمی تبصره‌ها و شروط |
+| M-023-04 | صفحه ۲۳، گذار به حفاظت از تنوع زیستی. | اصل ۲، بند ۱ | Principle 2، item 1 | هر دو نسخه مسئولیت حفاظت از تنوع زیستی جانوری و گیاهی را بیان می‌کنند. | UNRESOLVED — مرز صفحه و دامنه دقیق منبع |
+| M-024-01 | صفحه ۲۴: آسیب عمدی یا سازمان‌یافته به محیط‌زیست تعدی به رکن زمین است. | اصل ۲، ماده ۱ | Principle 2، Article 1 | آزمون آسیب عمدی/سازمان‌یافته و تعبیر رکن زمین در دو نسخه متناظر است. | UNRESOLVED — نیروی حقوقی و جبران |
+| M-024-02 | صفحه ۲۴: توسعه باید با معیار علمی، اخلاق زیستی و حکمت هماهنگ باشد؛ افق بلندمدت و فناوری پاک نیز مطرح است. | اصل ۲، ماده ۲؛ بندهای ۱ و ۲ | Principle 2، Article 2; Clauses 1–2 | هر دو نسخه معیار علمی/اخلاقی/حکمت، افق صدساله شهرسازی و تکلیف فناوری پاک را دارند. | UNRESOLVED — بررسی جداگانه شروط و تکالیف اجرایی |
+| M-024-03 | صفحه ۲۴: مشارکت عمومی در حفاظت زمین هم حق و هم تکلیف است. | اصل ۲، تبصره ۲ | Principle 2، Note 2 | صورت‌بندی حق و تکلیف در دو نسخه عملیاتی متناظر است. | UNRESOLVED — محل دقیق در منبع و پاسخگویی |
+| M-025-01 | صفحه ۲۵: همه انسان‌ها حق برابر بهره‌مندی از منابع حیات‌بخش زمین را دارند. | اصل ۳، بند ۱ | Principle 3، item 1 | بندهای عملیاتی فارسی و انگلیسی در سطح متن متناظرند. | UNRESOLVED — تأیید ذی‌نفعان و دامنه |
+| M-025-02 | صفحه ۲۵: هیچ دولت یا طبقه‌ای حق انحصار منابع طبیعی را ندارد. | اصل ۳، بند ۲؛ ماده ۲ | Principle 3، item 2; Article 2 | هر دو نسخه انحصار دولتی/طبقاتی و انحصار منابع به هر شکل را رد می‌کنند. | UNRESOLVED — بررسی استثناها و اجرا |
+| M-025-03 | صفحه ۲۵: توزیع بر پایه زیست/معیشت، عدالت اجتماعی و نسل‌های آینده؛ محکومیت انحصار و تخریب منابع؛ شواهد تاریخی و دینی/اخلاقی؛ حق منابع نسل‌های آینده. | اصل ۳، مواد ۱ و ۲؛ بندهای ۱ و ۲؛ تبصره‌های ۱ و ۲ | Principle 3، Articles 1–2; Clauses 1–2; Notes 1–2 | ساختار و عبارت‌بندی دو نسخه عملیاتی متناظرند. ادعاهای منبع و مفهوم «حق مالکیت زمانمند» نسل‌های آینده نیازمند تفسیر و بررسی شواهد مستقل‌اند. | UNRESOLVED — بررسی اتمی تفسیر و شواهد |
+
+### ۱۴.۳ یافته‌ها و محدودیت‌ها
+
+۱. دروازه مشاهده تصویری منبع برای صفحات ۲۲ تا ۲۸ طبق PR #180 تکمیل شده است. عبارت قدیمی «تصاویر هنوز بررسی نشده‌اند» در بخش ۱۱ فقط سابقه تاریخی است و وضعیت جاری محسوب نمی‌شود.
+
+۲. اکنون مقابله اولیه دوزبانه در سطح متن برای تمام ردیف‌های هنجاری F-01 از M-022-01 تا M-025-03 انجام شده است. بندهای عملیاتی فارسی و انگلیسی اصول ۱ تا ۳ از نظر ساختار هم‌تراز و از نظر عبارت‌بندی عمدتاً نزدیک‌اند.
+
+۳. هم‌ترازی ساختاری و متنی به‌تنهایی هم‌ارزی معنایی با منبع مادر را ثابت نمی‌کند. چارچوب گسترده مقدمه زمین، نیروی دقیق امانتداری/مالکیت، تبصره‌های اجرایی افزوده، «حق مالکیت زمانمند» نسل‌های آینده و سازوکارهای جبران همچنان باز هستند.
+
+۴. وضعیت تطبیق منبع با متن عملیاتی برای همه ردیف‌های M-022 تا M-025 همچنان `UNRESOLVED` است. در این همگام‌سازی هیچ ردیفی به `PRESERVED`، `MERGED`، `SPLIT`، `MOVED` یا `REWRITTEN` ارتقا نمی‌یابد.
+
+۵. ردیف‌های شواهد E-026 تا E-028 برای راستی‌آزمایی کتاب‌شناختی/منبعی و تعیین مقصد همچنان بازند. تصویر حضور آن‌ها را در منبع مادر تأیید می‌کند، نه صحت ادعاها یا اصالت نقل‌قول‌ها را.
+
+۶. این به‌روزرسانی رجیستر هیچ تغییری در متن منشور، اقلام انتشار، تنظیمات Pages، استقرار، DNS یا میزبانی ایجاد نمی‌کند.
+
+### ۱۴.۴ اقدامات کنترل‌شده بعدی
+
+۱. برای هر شناسه اتمی M-022 تا M-025، برگه رونویسی منبع تهیه شود که عبارت دقیق فارسی اسکن و نشانی تصویری صفحه را حفظ کند.
+۲. مسائل باز مشخص‌شده در بخش ۱۴.۳ با شواهد و بازبینی مستقل حل شوند؛ سپس وضعیت نهایی هر ردیف تعیین شود.
+۳. رجیستر شواهد E-026 تا E-028 ادامه یابد: گزارش/اثر/نسخه دقیق و استناد آن شناسایی و سپس مقصد عملیاتی در هر دو زبان بررسی شود.
+۴. وضعیت WisdomPact RC تا تکمیل همه دروازه‌های بازبینی و تأیید صریح صاحب پروژه **HOLD** باقی بماند.
