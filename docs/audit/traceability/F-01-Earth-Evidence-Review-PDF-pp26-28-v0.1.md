@@ -193,3 +193,13 @@ The prior PR #199 statement that canonical per-item P27 filenames were not found
 The P27-05/P27-06 image-boundary audit directly confirms that P27-05 begins on p. 27 and continues on p. 28, while P27-06 is a separate complete paragraph on p. 28. The earlier preliminary note that P27-06 might be only a heading is superseded by that later high-resolution scan audit. Both attributions remain unresolved; transcription confirmation is not primary-source verification.
 
 This synchronization updates the source inventory only. It does not promote any item to `VERIFIED` or `PRESERVED`, and it does not alter operative Charter text or release status. WisdomPact RC remains **HOLD**.
+
+## 7. Operational-clause crosswalk reference — after PR #202 (2026-12-10)
+
+The bilingual operational-clause crosswalk for source items P26-01 through P27-06 is now available at:
+
+- `F-01-P26-P27-Operational-Clause-Crosswalk-fa-en-v0.1.md`
+
+The crosswalk compares the source claims with the operative Persian and English Charter editions (`charter/CHARTER.md` and `charter/CHARTER-EN.md`) and records whether each item has direct thematic coverage, partial/indirect coverage, no clear operative destination, or is not yet reliably mappable.
+
+This is a traceability pointer only. It does not change the item-level source-verification status in this inventory, establish a source attribution, or promote any item to `VERIFIED` or `PRESERVED`. The crosswalk's thematic mappings must not be read as proof that the cited quotation, historical statement, scientific claim, or religious/philosophical attribution is accurate. The operative Charter files remain unchanged. WisdomPact RC remains **HOLD**.
