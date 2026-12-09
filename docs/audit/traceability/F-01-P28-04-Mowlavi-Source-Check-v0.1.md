@@ -7,11 +7,13 @@
 
 ## 1. Mother-source transcription
 
-Under the literary documentation section, item 3 is headed «مولوی». The visible verse fragment reads:
+Under the literary documentation section, item 3 is headed «مولوی». The page image has now been reopened at PDF page 28. The visible printed fragment reads:
 
-> «در زمین و آسمان این حکمت کای؟ نشدی،»
+> «در زمین و آسمان این حکمت کای نشدی،»
 
-The scan's lineation and punctuation are retained as closely as possible. The wording is unusual and may contain a transcription, printing, or OCR/source-image ambiguity. This audit does not silently repair it or supply missing words.
+The earlier question mark after «کای» is not visible in the scan and is removed from this controlled transcription. The unusual wording is legible in the scan; its syntax, intended meaning, exact literary source and attribution remain unresolved.
+
+The scan's lineation and visible punctuation are retained as closely as possible. The source image supports this transcription; the unusual wording is not silently repaired and no missing words are supplied.
 
 ## 2. Primary-text search
 
@@ -31,7 +33,7 @@ These are contextual parallels only, not source matches. A thematic resemblance 
 - The mother source attributes the fragment to Mowlavi but supplies no work title, book/section, verse number, edition, manuscript, or page locator.
 - The exact wording has not been verified in the primary text consulted.
 - The two adjacent *Mathnawi* passages above do not establish that the fragment is a quotation, paraphrase, or faithful adaptation.
-- A higher-resolution crop or an earlier source/reference used by the mother-source author may be needed to resolve the reading and attribution.
+- A higher-resolution crop is not currently required to resolve the visible letters in the supplied scan. Further evidence is needed for the phrase's syntax, intended meaning and attribution.
 
 **Disposition: P28-04 remains UNRESOLVED.** Do not mark VERIFIED or PRESERVED. Do not silently replace the source wording with a thematically similar verse.
 
