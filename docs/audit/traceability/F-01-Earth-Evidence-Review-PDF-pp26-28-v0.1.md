@@ -25,13 +25,13 @@ No item below is marked `VERIFIED`.
 
 | Item | What the mother source states | Locator present in the mother source | Status / verification required |
 |---|---|---|---|
-| P26-01 | Reports emphasize that destruction of the Earth directly threatens food security, health and humanity's future. | “IPCC” and “UNESCO” appear immediately above the paragraph; no report title, year, page, URL or exact passage is supplied here. | SOURCE_PRESENT; REFERENCE_UNRESOLVED; CLAIM_UNVERIFIED. Identify the exact IPCC/UNESCO publications and compare the wording. |
+| P26-01 | Reports emphasize that destruction of the Earth directly threatens food security, health and humanity's future. | “IPCC” and “UNESCO” appear; no original report is pinpointed. | SOURCE_PRESENT; original attribution `UNRESOLVED`; audit-added IPCC/UNESCO sources partially corroborate narrower links among land/ecosystem degradation, food security and health; exact source/quotation and broad wording remain unverified. See `F-01-P26-01-IPCC-UNESCO-Source-Check-v0.1.md`. |
 | P26-02 | Life developed on Earth “from 3.7 billion years ago”; humans are described as the latest guests of this home. | Heading: “زمین‌شناسی و فرگشت”; no study or author cited. | SOURCE_PRESENT; CLAIM_UNVERIFIED. Verify the age statement and distinguish earliest evidence of life from the date life itself originated. Do not silently normalize the source's claim. |
-| P26-03 | A Qur'anic passage is used to say humans were brought forth from Earth and charged with its cultivation. | “هود ۶۱” is visible; Arabic text in the scan/OCR is degraded. | SOURCE_PRESENT; OCR_UNCERTAIN; QUOTE_UNVERIFIED. Check the Arabic against a reliable Qur'an text and verify the translation. |
-| P26-04 | “فساد در زمین پس از اصلاح آن روا نیست.” | No verse locator is legible next to this sentence on the page. | SOURCE_PRESENT; REFERENCE_UNRESOLVED; QUOTE_UNVERIFIED. Identify the exact verse/source before attributing it. |
-| P26-05 | The New Testament is represented by “زمین و ملأ آن، ملک خداوند است.” | “مزمور ۲۴” appears; this is a Psalm locator, not a New Testament book locator. | SOURCE_PRESENT; REFERENCE_UNRESOLVED; QUOTE_UNVERIFIED. Resolve the source classification, exact Psalm verse, original wording and Persian translation. |
-| P26-06 | The human being is described as “خادم باغ خدا” rather than absolute owner. | No exact Biblical book/chapter/verse is supplied. | SOURCE_PRESENT; REFERENCE_UNRESOLVED; QUOTE_UNVERIFIED. Locate the textual basis and distinguish quotation from interpretive paraphrase. |
-| P26-07 | The Avesta is said to identify Earth with “سپندارمذ” and the human responsibility with guarding “آشه (نظم هستی)”. | “اوستا” is named, but no Yasna/section/verse/edition is specified. | SOURCE_PRESENT; OCR_UNCERTAIN; REFERENCE_UNRESOLVED; CLAIM_UNVERIFIED. Check terminology and exact passage against a critical/recognized edition. |
+| P26-03 | A Qur'anic passage is used to say humans were brought forth from Earth and charged with its cultivation. | Qur'an 11:61 (Hud); exact Persian scan wording still requires image-level comparison. | SOURCE_PRESENT; source identified; Earth-origin and inhabitation/cultivation sense supported; exact Persian translation and “entrustment” remain interpretive/unresolved. See `F-01-P26-03-07-Scriptural-Avestan-Source-Check-v0.1.md`. |
+| P26-04 | “فساد در زمین پس از اصلاح آن روا نیست.” | Qur'an 7:56 is the identified close textual parallel; locator absent/unclear in mother source. | SOURCE_PRESENT; source identified as a shortened paraphrase; exact scan transcription and full-vs-shortened wording remain to be checked. See `F-01-P26-03-07-Scriptural-Avestan-Source-Check-v0.1.md`. |
+| P26-05 | The New Testament is represented by “زمین و ملأ آن، ملک خداوند است.” | Psalm 24:1 identified; Psalms belongs to the Hebrew Bible / Old Testament, not the New Testament. | SOURCE_PRESENT; source identified; mother-source classification error confirmed; exact Persian version unresolved. See `F-01-P26-03-07-Scriptural-Avestan-Source-Check-v0.1.md`. |
+| P26-06 | The human being is described as “خادم باغ خدا” rather than absolute owner. | Genesis 2:15 is a strong textual parallel. | SOURCE_PRESENT; textual parallel identified; “servant of God's garden” is interpretive shorthand, not the verse's exact wording; exact theological source remains unresolved. See `F-01-P26-03-07-Scriptural-Avestan-Source-Check-v0.1.md`. |
+| P26-07 | The Avesta is said to identify Earth with “سپندارمذ” and the human responsibility with guarding “آشه (نظم هستی)”. | Specialist Iranica entry identifies Spəntā Ārmaiti with Earth/guardianship and discusses Aša; exact Avesta edition and primary locus for human duty toward Aša not identified. | SOURCE_PRESENT; Earth/Ārmaiti association supported by secondary scholarship; broader human duty toward Aša remains interpretive/unverified. See `F-01-P26-03-07-Scriptural-Avestan-Source-Check-v0.1.md`. |
 
 ### PDF page 27 — Hindu and East Asian references; Greek and Islamic philosophy
 
@@ -41,8 +41,8 @@ No item below is marked `VERIFIED`.
 | P27-02 | A Dao De Jing saying: “انسان زیر آسمان و بر زمین می‌زید؛ و این هماهنگی ... حکمت است.” | “دائو د جینگ” only; no chapter/verse/edition. | SOURCE_PRESENT; OCR_UNCERTAIN; REFERENCE_UNRESOLVED; QUOTE_UNVERIFIED. Locate the passage in a named translation and compare exact wording. |
 | P27-03 | Aristotle: Earth is described as a fundamental element and the center of ...; the relation of human and Earth is described as matter and form. | “ارسطو - فیزیک و متافیزیک”; no book/chapter/section. The OCR is corrupted around the first sentence. | SOURCE_PRESENT; OCR_UNCERTAIN; REFERENCE_UNRESOLVED; CLAIM_UNVERIFIED. Separate Aristotelian cosmology from the matter/form claim and locate each in the cited works. |
 | P27-04 | Plato is said to regard the world and Earth as a “living being” in Timaeus. | “افلاطون” and “تیمائوس”; no Stephanus number or edition. | SOURCE_PRESENT; REFERENCE_UNRESOLVED; CLAIM_UNVERIFIED. Locate the exact passage and specify whether “Earth” or the “cosmos/world” is the subject. |
-| P27-05 | Ibn Sina is said to describe Earth as a being with “... حیات” and the human as part of it. | “ابن‌سینا - شفا و اشارات”; OCR for the key phrase is corrupted; no volume/section/page. | SOURCE_PRESENT; OCR_UNCERTAIN; REFERENCE_UNRESOLVED; CLAIM_UNVERIFIED. Do not reconstruct the damaged phrase; locate it in a specified edition. |
-| P27-06 | Suhrawardi / Illuminationist philosophy is listed as the next reference. | Heading only at the end of page 27; the supporting proposition continues, if at all, beyond this page. | SOURCE_PRESENT; destination/context incomplete. Read the following page before assigning a complete proposition. |
+| P27-05 | Ibn Sina is said to describe Earth as a being with “... حیات” and the human as part of it. | The sentence begins on PDF p. 27 and continues on p. 28: Earth supposedly possesses “life and consciousness” and is subject to change/movement; broad locator “Shifa and Isharat”. | SOURCE_PRESENT; mother-source transcription confirmed across page boundary; exact Avicenna primary-text locus not found; attribution `UNRESOLVED`. See `F-01-P27-05-06-Image-Boundary-Attribution-Audit-v0.1.md` and `F-01-P27-05-06-Avicenna-Suhrawardi-Source-Check-v0.1.md`. |
+| P27-06 | Suhrawardi: Earth is described as a manifestation of the light of existence, with dignity deriving from closeness to the source of light; the paragraph further interprets Earth as more than physical matter and as a level of divine-light manifestation. | Complete, separate paragraph on PDF p. 28; heading is not merely a dangling p. 27 heading. | SOURCE_PRESENT; complete mother-source paragraph transcribed; exact primary-text locus in Suhrawardi remains unidentified; attribution `UNRESOLVED`. Do not present the wording as a verified Suhrawardi quotation. See `F-01-P27-05-06-Image-Boundary-Attribution-Audit-v0.1.md`. |
 
 ### PDF page 28 — modern philosophy, literary quotations and historical claims
 
@@ -176,3 +176,20 @@ For every item, the next evidence record must contain: exact source title; autho
 ۴. گام بعد: تعیین نشانی دقیق منابع به‌صورت موردبه‌مورد؛ ابتدا P26-01 (IPCC/UNESCO) و P26-03 تا P26-07 (ارجاعات دینی)، سپس انتساب‌های فلسفی و ادبی.  
 ۵. فقط پس از راستی‌آزمایی منبع، ادعا به بند عملیاتی مشخص پیوند داده و وضعیت حفظ، فشرده‌سازی، گسترش، انتقال یا حذف آن بررسی شود.  
 ۶. وضعیت WisdomPact RC همچنان **HOLD** است. این ممیزی متن منشور، اقلام انتشار، GitHub Pages، استقرار، DNS، میزبانی یا سطح دسترسی مخزن را تغییر نمی‌دهد.
+
+
+## 6. Detailed-record coverage update — after PR #199 (2026-12-10)
+
+A repository-path audit on `main` confirms the following actual detailed records in `docs/audit/traceability/`:
+
+- P26-01: `F-01-P26-01-IPCC-UNESCO-Source-Check-v0.1.md`.
+- P26-03 through P26-07: `F-01-P26-03-07-Scriptural-Avestan-Source-Check-v0.1.md`.
+- P27-01 through P27-02: `F-01-P27-01-02-Hindu-Daoist-Source-Check-v0.1.md`.
+- P27-03 through P27-04: `F-01-P27-03-04-Aristotle-Plato-Source-Check-v0.1.md`.
+- P27-05 through P27-06: `F-01-P27-05-06-Avicenna-Suhrawardi-Source-Check-v0.1.md` and the image-boundary supplement `F-01-P27-05-06-Image-Boundary-Attribution-Audit-v0.1.md`.
+
+The prior PR #199 statement that canonical per-item P27 filenames were not found at assumed paths was a path-pattern limitation: the actual records are grouped by pairs and ranges. It must not be read as evidence that P27 records are absent. P26 coverage is also partial rather than absent: P26-01 and P26-03–P26-07 have grouped checks; no P26-02 item-level check was found in the current traceability directory listing. This does not establish that no differently named record exists elsewhere in the repository.
+
+The P27-05/P27-06 image-boundary audit directly confirms that P27-05 begins on p. 27 and continues on p. 28, while P27-06 is a separate complete paragraph on p. 28. The earlier preliminary note that P27-06 might be only a heading is superseded by that later high-resolution scan audit. Both attributions remain unresolved; transcription confirmation is not primary-source verification.
+
+This synchronization updates the source inventory only. It does not promote any item to `VERIFIED` or `PRESERVED`, and it does not alter operative Charter text or release status. WisdomPact RC remains **HOLD**.
