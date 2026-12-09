@@ -104,3 +104,22 @@ This pass does **not** certify semantic equivalence, legal validity, scientific 
 ۳. تکمیل مقابله بندبه‌بند فارسی/انگلیسی برای M-022 تا M-025 و حفظ ردیف مستقل برای هر ماده، بند و یادداشت.
 ۴. پس از تکمیل این کنترل‌ها، پیشنهاد وضعیت‌های `PRESERVED`، `REWRITTEN`، `RELOCATED`، `OMITTED` یا `ADDED` همراه با شواهد.
 ۵. در تمام این مرحله، متن منشور، خروجی‌های انتشار، تنظیمات GitHub Pages و استقرار عمومی بدون تغییر باقی بمانند.
+
+
+## 7. Addendum — page 28 transcription control (2026-12-09)
+
+A fresh visual read of the original scan at PDF page 28 resolves two transcription mismatches in the earlier inventory:
+
+- **P28-02 (Shahnameh):** the image reads «زمین آفرینده جان است.» The spelling «آفرینده» is retained exactly as printed; it is not normalized to «آفریننده».
+- **P28-04 (Mowlavi):** the image reads «در زمین و آسمان این حکمت کای نشدی،». The image does not show a question mark after «کای». The previous inventory wording «در زمین و آسمان بی‌حکمتت کاری نشد» is not what appears in the scan and is withdrawn as a transcription of the mother source.
+
+These corrections establish only the mother-source reading. They do not authenticate the Shahnameh or Mowlavi attribution, establish the intended meaning of the unusual Mowlavi phrase, or change either operative Charter edition. P28-02 and P28-04 remain unresolved as literary quotations.
+
+### نسخه فارسی
+
+بازخوانی مستقیم تصویر اسکن‌شده صفحه ۲۸ دو اختلاف رونویسی در رجیستر پیشین را روشن کرد:
+
+- **P28-02 (شاهنامه):** عبارت چاپ‌شده در تصویر «زمین آفرینده جان است.» است. املای «آفرینده» عیناً حفظ می‌شود و به «آفریننده» تبدیل نمی‌شود.
+- **P28-04 (مولوی):** عبارت چاپ‌شده در تصویر «در زمین و آسمان این حکمت کای نشدی،» است. پس از «کای» علامت سؤال دیده نمی‌شود. عبارت قبلی رجیستر، یعنی «در زمین و آسمان بی‌حکمتت کاری نشد»، رونویسی درست منبع مادر نیست و از این حیث پس گرفته می‌شود.
+
+این اصلاح فقط خوانش منبع مادر را تثبیت می‌کند؛ انتساب به شاهنامه یا مولوی، معنای عبارت نامتعارف مولوی یا صحت نقل‌قول را اثبات نمی‌کند. وضعیت هر دو مورد از نظر اصالت نقل‌قول همچنان حل‌نشده است. هیچ‌یک از دو نسخه اجرایی منشور تغییر نمی‌کند.
