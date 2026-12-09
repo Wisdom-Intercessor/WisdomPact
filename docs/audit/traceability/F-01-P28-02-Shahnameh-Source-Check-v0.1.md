@@ -8,9 +8,9 @@
 
 Under “4. مستندات ادبی” → “1. شاهنامه”, the scanned page appears to state:
 
-> «زمین آفرینده جان است.»
+> «زمین آفریننده جان است.»
 
-This is recorded as a transcription of the mother source, not as a verified line of Ferdowsi. The spelling is preserved as it appears in the scan; a critical edition and exact verse locator are not supplied.
+This is recorded as a transcription of the mother source, not as a verified line of Ferdowsi. The original scan reads «زمین آفریننده جان است.» The previous detailed workpaper's spelling «آفرینده» was a transcription error and is corrected here. A critical edition and exact verse locator are not supplied.
 
 ## 2. Primary-text check
 

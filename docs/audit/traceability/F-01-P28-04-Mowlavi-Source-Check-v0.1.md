@@ -9,9 +9,9 @@
 
 Under the literary documentation section, item 3 is headed «مولوی». The visible verse fragment reads:
 
-> «در زمین و آسمان این حکمت کای؟ نشدی،»
+> «در زمین و آسمان بی‌حکمت کاری نشد.»
 
-The scan's lineation and punctuation are retained as closely as possible. The wording is unusual and may contain a transcription, printing, or OCR/source-image ambiguity. This audit does not silently repair it or supply missing words.
+The source scan was re-opened at high resolution (PDF page 28). The visible wording is «در زمین و آسمان بی‌حکمت کاری نشد.» The earlier transcription «در زمین و آسمان این حکمت کای؟ نشدی،» was incorrect and is superseded by this image-verified reading. The correction records the scan; it does not authenticate the attribution to Mowlavi.
 
 ## 2. Primary-text search
 
@@ -31,9 +31,9 @@ These are contextual parallels only, not source matches. A thematic resemblance 
 - The mother source attributes the fragment to Mowlavi but supplies no work title, book/section, verse number, edition, manuscript, or page locator.
 - The exact wording has not been verified in the primary text consulted.
 - The two adjacent *Mathnawi* passages above do not establish that the fragment is a quotation, paraphrase, or faithful adaptation.
-- A higher-resolution crop or an earlier source/reference used by the mother-source author may be needed to resolve the reading and attribution.
+- The visual reading is now resolved from the original scan. The attribution and primary-text locator remain unresolved; further work requires identifying a Mathnawi/Divan edition or another source used by the mother-source author.
 
-**Disposition: P28-04 remains UNRESOLVED.** Do not mark VERIFIED or PRESERVED. Do not silently replace the source wording with a thematically similar verse.
+**Disposition: P28-04 remains UNRESOLVED for attribution and primary-source verification.** The mother-source transcription is visually verified; the Mowlavi attribution is not. Do not mark the quotation VERIFIED or PRESERVED, and do not substitute a thematically similar verse.
 
 ## 4. Scope
 
