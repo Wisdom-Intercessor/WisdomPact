@@ -135,3 +135,39 @@ Notable scope distinction: the mother source's first human principle explicitly 
 - Master traceability matrix: `docs/audit/traceability/WisdomPact-Traceability-Matrix-v0.2.md`.
 - Operative Persian: `charter/CHARTER.md`, Principles 4–8.
 - Operative English: `charter/CHARTER-EN.md`, Principles 4–8.
+
+
+## 10. Full-document destination check — 2026-12-10
+
+A full-text search was run across the current operative Persian and English files, including the protocols and covenant sections, after the initial P4–P8 comparison. This search is a destination check, not a judgment that thematic mentions are equivalent to the source's complete propositions.
+
+### 10.1 Freedom-related source content (H32)
+
+| Source proposition / theme | Persian operative destination found | English operative destination found | Result |
+|---|---|---|---|
+| Freedom of expression and public participation | Protocol 4, Article 3: freedom of expression, press, assembly, association and religion | Protocol 4, Article 3: freedom of expression, press, assembly, association and religion | Direct destination for these specified freedoms; not a complete match for all source content. |
+| Freedom and equal participation for minorities | Protocol 3, Article 1 | Protocol 3, Article 1 | Related destination, scoped to minorities. |
+| Freedom of choice | Protocol 10, Article 2, in the end-of-life context | Protocol 10, Article 2, in the end-of-life context | Narrow, context-specific destination; not a general right to choice. |
+| General commitment to freedom and human rights | Covenant with the Human Being, Individual and Society | Covenant with the Human Being, Individual and Society | General pledge, not a detailed operative clause. |
+| Freedom of thought and the source's complete freedom/growth formulations | No distinct clause located in the full operative text search | No distinct clause located in the full operative text search | No exact destination established; remains an owner-review gap candidate. |
+
+**Revised disposition:** the earlier statement that freedom-related material might be relocated remains partly confirmed: expression, minority participation and context-specific choice have destinations elsewhere. The full source principle “human dignity and freedom” is not shown to be completely preserved. The source's distinct freedom-of-thought formulation and its complete freedom/growth package have no exact destination identified by this search. Do not mark H32 `PRESERVED`.
+
+### 10.2 Seven-aspect model (H40)
+
+A full-document search of both operative language files found no explicit seven-aspect / seven-dimension human taxonomy corresponding to the source page 40 list. The operative Charter contains related concepts in separate locations—for example, Principle 8 addresses bodily, mental and spiritual health; Principle 6 addresses ethical responsibility and human growth; Protocol 4 addresses expression and participation; and the wisdom definition and levels of realization address individual, institutional, social/civilizational and intergenerational levels. These are distributed thematic correspondences, not a seven-part human model and not proof of preservation of the source's taxonomy.
+
+**Disposition:** `SOURCE_PRESENT`; `NO_EXACT_SEVEN-ASPECT_TAXONOMY_FOUND_IN_FULL_OPERATIVE_FA_EN_TEXT`; related concepts are distributed; no exact destination or complete preservation established. A separate owner decision is required if the seven-aspect model is to be reinstated as an explicit framework.
+
+### 10.3 Human connector diagram (H31)
+
+The operative Charter discusses theoretical and practical wisdom in its conceptual definitions and in the broader wisdom framework, but the specific human-as-connector diagram and its complete labeled structure from source page 31 were not found as a reproduced diagram or equivalent explicit model in the operative text search. This is a conceptual overlap only; the source diagram remains a distinct source element whose exact transcription/redraw and destination require owner review.
+
+### 10.4 Search limits and release disposition
+
+- Search corpus: current `charter/CHARTER.md` and `charter/CHARTER-EN.md` on `main`, including protocols, appendices and covenant sections.
+- Search method: full-file text search for the source's freedom formulations and explicit seven-aspect / dimension terminology, followed by inspection of relevant hits in context.
+- A negative text-search result does not exclude an equivalent idea expressed with different terminology or present only in a non-text graphic. It does establish that no explicit seven-part taxonomy was found in the searchable operative text.
+- No operative Charter file was changed.
+- H32 remains partially mapped; H31 and H40 remain unresolved as explicit source-model transfers.
+- No item is promoted to `VERIFIED` or `PRESERVED`; WisdomPact RC remains **HOLD**.
