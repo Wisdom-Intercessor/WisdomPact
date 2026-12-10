@@ -16,29 +16,29 @@ Accordingly, the source list is transcribed as an **unverified reference invento
 
 ## 2. Visible reference inventory
 
-The descriptions below are conservative transcriptions/paraphrases of what is legible in the scan. They are not quotations certified against the named primary works.
+The descriptions below are conservative transcriptions/paraphrases of what is legible in the scan. Persian phrases in the “visible wording” column are transcribed from the scanned source; punctuation and orthography are normalized where necessary. They are **not** quotations checked against the named primary works.
 
-| Local ID | PDF page | Source heading | Visible name / label | Visible proposition or context (conservative paraphrase) | Locator status |
+| Local ID | PDF page | Source heading | Visible name / label | Visible wording in mother source (Persian; normalized) | Locator status |
 |---|---:|---|---|---|---|
-| H39-REF-SCI-01 | 39 | Scientific / disciplinary | Harari — *Sapiens* | A proposition about humans as meaning-making beings. | Work is named; edition, page and exact passage absent. |
-| H39-REF-SCI-02 | 39 | Scientific / disciplinary | Damasio | Awareness, responsibility and emotion are associated with human consciousness. | Author only; work and passage absent. |
-| H39-REF-SCI-03 | 39 | Scientific / disciplinary | Maslow | Human needs, fulfillment and self-actualization are referenced. | Author only; work and passage absent. |
-| H39-REF-SCI-04 | 39 | Scientific / disciplinary | Wilson | Cooperation / sociality is presented as a basis of human social life. | Author only; work and passage absent. |
-| H39-REF-REL-01 | 39 | Religious | Qur'an | A creation-related passage is invoked. | Scripture named; surah/ayah and translation absent. Exact wording requires direct collation. |
-| H39-REF-REL-02 | 39 | Religious | Bible | A passage concerning the human being created in God's image is invoked. | Book/chapter/verse and translation absent. |
-| H40-REF-REL-03 | 40 | Religious | Torah | A proposition concerning the sanctity of human life is invoked. | Textual location, edition and translation absent. Relationship to the Bible entry is unspecified. |
-| H40-REF-REL-04 | 40 | Religious | Avesta | A proposition concerning human conduct / choosing the good is invoked. | Yasna/Gatha or other textual locator and translation absent. |
-| H40-REF-PHI-01 | 40 | Philosophical | Socrates | A proposition about life and its worth is attributed to Socrates. | No primary dialogue, speaker/context, Greek text or reliable edition identified. |
-| H40-REF-PHI-02 | 40 | Philosophical | Ibn Sina | A proposition concerning intellect / the human being is attributed to Ibn Sina. | No work, section, Arabic text or edition identified. |
-| H40-REF-PHI-03 | 40 | Philosophical | Mulla Sadra | A proposition concerning human movement toward perfection is attributed to Mulla Sadra. | No work, volume, discussion or edition identified. |
-| H40-REF-PHI-04 | 40 | Philosophical | Kant | A proposition concerning human purpose / dignity is attributed to Kant. | No work, section, German text or translation identified. |
-| H40-REF-HIS-01 | 40 | Historical | Cyrus Cylinder | The source associates the cylinder with freedom and human dignity. | Object named; no museum/catalogue identifier, line numbers, edition or translation specified. |
-| H40-REF-HIS-02 | 40 | Historical | Renaissance | The Renaissance is invoked as a historical reference to human development. | No historian, work, periodization or claim-specific evidence identified. |
-| H40-REF-HIS-03 | 40 | Historical | Iranian and Greek civilizations | The civilizations are invoked in connection with human ethics / civilization. | No primary or scholarly works, period, or specific evidence identified. |
-| H40-REF-LIT-01 | 40 | Literary | Rumi | A short literary fragment is attributed to Rumi. | No work, book/section, manuscript/edition or reliable text identified. |
-| H40-REF-LIT-02 | 40 | Literary | Hafez | A short literary fragment is attributed to Hafez. | No ghazal number, matla, edition or manuscript basis identified. |
-| H40-REF-LIT-03 | 40 | Literary | Saadi | A short literary fragment is attributed to Saadi. | No work, chapter/section, poem locator or edition identified. |
-| H40-REF-LIT-04 | 40 | Literary | Ferdowsi | A short literary fragment is attributed to Ferdowsi. | No Shahnameh episode, verse locator or edition identified. |
+| H39-REF-SCI-01 | 39 | Scientific / disciplinary | Harari — *Sapiens* | انسان تنها موجود معنا‌آفرین است. | Work label is visible; edition, page and exact passage absent. |
+| H39-REF-SCI-02 | 39 | Scientific / disciplinary | Damasio | آگاهی، مسئولیت و احساس، پایه خرد انسانی است. | Author only; work and passage absent. |
+| H39-REF-SCI-03 | 39 | Scientific / disciplinary | Maslow | انسان نیاز به کمال و خودشکوفایی دارد. | Author only; work and passage absent. |
+| H39-REF-SCI-04 | 39 | Scientific / disciplinary | Wilson | همدلی و همکاری، اساس اجتماعی بودن انسان است. | Author only; work and passage absent. |
+| H39-REF-REL-01 | 39 | Religious | قرآن | «وَلَقَدْ خَلَقْنَا الْإِنْسَانَ فِي أَحْسَنِ تَقْوِيمٍ» | Surah/ayah and translation are not supplied in the mother source. |
+| H39-REF-REL-02 | 39 | Religious | انجیل | انسان در صورت خدا آفریده شد. | Book/chapter/verse and translation absent. |
+| H40-REF-REL-03 | 40 | Religious | تورات | جان انسان مقدس است. | Textual location, edition and translation absent; relation to the Bible entry unspecified. |
+| H40-REF-REL-04 | 40 | Religious | اوستا | انسان باید خیر را برگزیند. | Yasna/Gatha or other textual locator and translation absent. |
+| H40-REF-PHI-01 | 40 | Philosophical | سقراط | زندگی بدون اندیشه ارزش زیستن ندارد. | No primary dialogue, speaker/context, Greek text or reliable edition identified. |
+| H40-REF-PHI-02 | 40 | Philosophical | ابن‌سینا | عقل، جوهره انسان است. | No work, section, Arabic text or edition identified. |
+| H40-REF-PHI-03 | 40 | Philosophical | ملاصدرا | انسان در حرکت به سوی کمال است. | No work, volume, discussion or edition identified. |
+| H40-REF-PHI-04 | 40 | Philosophical | کانت | انسان غایت است نه ابزار. | No work, section, German text or translation identified. |
+| H40-REF-HIS-01 | 40 | Historical | منشور کوروش | آزادی و کرامت انسان. | Object named; no museum/catalogue identifier, inscription line numbers, edition or translation specified. |
+| H40-REF-HIS-02 | 40 | Historical | رنسانس | انسان مرکز توسعه. | No historian, work, periodization or claim-specific evidence identified. |
+| H40-REF-HIS-03 | 40 | Historical | تمدن ایران و یونان | زیبایی خرد و اخلاق. | No primary or scholarly works, period, or specific evidence identified. |
+| H40-REF-LIT-01 | 40 | Literary | مولوی | «ز آدمی‌زادی مردم و نامی شدم...» | No work, book/section, manuscript/edition or reliable text identified. |
+| H40-REF-LIT-02 | 40 | Literary | حافظ | «آدمی در عالم خاکی نمی‌آید به دست...» | No ghazal number, matla, edition or manuscript basis identified. |
+| H40-REF-LIT-03 | 40 | Literary | سعدی | «بنی‌آدم اعضای یک پیکرند» | No work, chapter/section, poem locator or edition identified. |
+| H40-REF-LIT-04 | 40 | Literary | فردوسی | «توانا بود هر که دانا بود» | No Shahnameh episode, verse locator or edition identified. |
 
 ## 3. Verification requirements
 
