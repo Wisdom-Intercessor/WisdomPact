@@ -37,6 +37,7 @@
 - Security, peace and civilizational justice audit WI-CHARTER-AUD-8P-04: file commit 03d84583bf5a67da61e2b549dc1961fdc49fee72; blob SHA d6cc75b99fd9882e5fe8a1c2f1726222c9d8af62; GitHub PR #226 (OPEN / DRAFT / UNMERGED).
 - Creativity, arts and civilizational inspiration audit WI-CHARTER-AUD-8P-05: file commit bd06dd2af69e194f3842218b1bcb62727d589483; blob SHA acc3e4219bfbc398476694152f457695967f317b; GitHub PR #227 (OPEN / DRAFT / UNMERGED).
 - Generations and intergenerational responsibility audit WI-CHARTER-AUD-8P-06: file commit 10aaf924ffa1a823f2487af9591457549fb8445b; blob SHA bc8ba338e409cb2225e4c04b353401605cf8ac31; GitHub PR #228 (OPEN / DRAFT / UNMERGED).
+- Wisdom-centered governance and global cooperation audit WI-CHARTER-AUD-8P-07: file commit da7079ca91b9ef93c533fb1bf9a331ac847cdea2; blob SHA f2266a2b8a14dcd98cb9b13b8c34ecb8195a54c6; GitHub PR #229 (OPEN / DRAFT / UNMERGED).
 - PR status is a review/workflow status, not a source approval or a legal/academic certification.
 
 ## 5. Verification and remaining controls
