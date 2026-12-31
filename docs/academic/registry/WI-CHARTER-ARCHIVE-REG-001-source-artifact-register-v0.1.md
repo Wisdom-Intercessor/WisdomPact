@@ -1,0 +1,44 @@
+# WI-CHARTER-ARCHIVE-REG-001 — Source & Artifact Register v0.1
+
+**Parent record:** WI-CHARTER-ACADEMIC-ARCHIVE-001  
+**Record status:** WORKING / metadata verified for listed artifacts  
+**Date:** 2027-01-01  
+**Rule:** SHA-256 values were calculated from the exact raw bytes materialized from the Library. They identify these exact byte sequences; they do not certify authenticity, authorship, or legal validity.
+
+## 1. Primary source register
+
+| ID | Artifact | Role / version | Extent | Bytes | SHA-256 | Audit status |
+|---|---|---|---:|---:|---|---|
+| SRC-FA-WORD-001 | Immortal Wisdom Global Charter_8888.docx | Persian mother-source A; source edition, 158 pages | 158 pp. | 2,588,279 | b7a89e885f42e1cf4aeb3f345e7328c3a55f7daaee5bca7ea3b2605084f6cfbd | Primary; structural extraction available; clause-level comparison ongoing |
+| SRC-FA-PDF-001 | Eternal Wisdom Charter (Wisdom Pact).pdf | Persian mother-source B; scanned PDF | 107 pp. | 9,728,861 | 4930a9ff2e563df4d5662fc066827edbe0a67af2e1d0e68207ca604b06a04a1a | Primary; image-based; complete OCR/page audit pending |
+| SRC-EN-PDF-001 | Eternal-Wisdom-Charter-v1.0-EN.pdf | English structured edition v1.0 (2026) | 60 pp. | 2,002,150 | bae2dfc9a2f6636b8b6292d37d9fefaba286649520188597f6c50fd2f783ad98 | Comparison edition; clause-level alignment not established |
+
+## 2. Working audit artifacts
+
+| ID | Artifact | Version / role | Bytes | SHA-256 | Status |
+|---|---|---|---:|---|---|
+| AUD-REPORT-0020 | Eternal_Wisdom_Charter_Master_Comparative_Audit_v2.0_WORKING.docx | Comparative audit framework/report | 46,038 | 73df95d10875604b133742e51f513f5a714e556e95fd1004af061705e2c860d4 | WORKING; not a certified concordance |
+| AUD-REGISTER-0020 | Eternal_Wisdom_Charter_Clause_Register_v2.0_WORKING.xlsx | Clause-level working register | 25,239 | ea5fedc824903ea489043acb6b5f5c1357e53393fa0771eb8ddb6ce9d0cff3a4 | WORKING; completeness and row-level validation pending |
+
+## 3. Provenance and immutable references
+
+- Library file IDs: Word `file_0000000007e4821184cc083d64761640`; Persian PDF `file_000000009c70922fadf121055bd4f1f3`; English PDF `file_000000005a68921083d34183b78691db`; audit DOCX `file_00000000ec64922f82ef53a1d8de683e`; register XLSX `file_000000004d3c922fbf368f5a85c0daa7`.
+- The duplicate Library listing for the Persian PDF has a separate Library entry ID but the same byte size; the hash above is calculated from the materialized source file ID listed here.
+- Do not replace, normalize, OCR-overwrite, or silently rename the primary sources. Any OCR/transcription must be a separately versioned derivative with page-level provenance.
+- No version numbers have been inferred where the source metadata does not establish them. Record the original source identity separately from the audit record version.
+
+## 4. Cross-system links
+
+- Notion archive parent: https://app.notion.com/p/4471e4cae7e5818f9426f2540c0b1f50
+- GitHub repository: https://github.com/Wisdom-Intercessor/WisdomPact
+- Related economic pillar audit: Notion page WI-CHARTER-AUD-8P-01; GitHub PR #222 (OPEN / DRAFT / UNMERGED).
+- Current registry PR: to be linked after creation and read-back.
+
+## 5. Verification and remaining controls
+
+- Raw-file materialization succeeded for all five listed artifacts.
+- SHA-256 calculation completed against those materialized bytes.
+- Page counts and sizes are recorded from source metadata; they do not replace visual/page-level verification.
+- Missing at this stage: original DOCX's source upload date/author metadata review; PDF embedded metadata and page-by-page OCR verification; English PDF clause-level mapping; any external signature or authenticity validation.
+- The two Persian sources remain co-primary and independent. The English file is a comparison edition, not a replacement.
+- GitHub PR merge state is not a source approval. No PR is to be merged without explicit user approval.
