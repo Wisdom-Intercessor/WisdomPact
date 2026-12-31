@@ -31,7 +31,7 @@
 
 - Notion archive parent: https://app.notion.com/p/4471e4cae7e5818f9426f2540c0b1f50
 - GitHub repository: https://github.com/Wisdom-Intercessor/WisdomPact
-- Related economic pillar audit: Notion page WI-CHARTER-AUD-8P-01; GitHub PR #222 MERGED (audit artifact only). Clause-level supplement WI-CHARTER-AUD-8P-01-CL v0.1: PR #232 OPEN / DRAFT / UNMERGED.
+- Related economic pillar audit: Notion page WI-CHARTER-AUD-8P-01; GitHub PR #222 MERGED (audit artifact only). Clause-level supplement WI-CHARTER-AUD-8P-01-CL v0.1: PR #232 MERGED on 2026-12-31 22:52:00 UTC (audit artifact only). Technology clause-level supplement WI-CHARTER-AUD-8P-02-CL v0.1: PR #233 OPEN / DRAFT / UNMERGED.
 - Eight individual Part III audit files are in GitHub main:
   - WI-CHARTER-AUD-8P-01 — PR #222 — blob SHA `02d27de134c9a62bbc28be089b86ca3ecebc7332`.
   - WI-CHARTER-AUD-8P-02 — PR #224 — blob SHA `6c8e8ba6bcb0f1f09f99536cdfc893f53ea30aa3`.
@@ -45,7 +45,8 @@
 - Synthesis file: https://github.com/Wisdom-Intercessor/WisdomPact/blob/main/docs/audit/traceability/WI-CHARTER-AUD-8P-X-Cross-Pillar-Synthesis-Conflict-Register-fa-en-v0.1.md
 - Notion synthesis page: https://app.notion.com/p/4471e4cae7e5817cb3cef06463bacc00?pvs=204
 - The merged status of PRs #222 and #224–#231 means the audit records are in main; it does not certify or approve the Charter.
-- Economic clause-level supplement WI-CHARTER-AUD-8P-01-CL v0.1 is tracked in PR #232 (OPEN / DRAFT / UNMERGED). The supplement records visually verified Persian PDF pp. 90–91 alongside Word pp. 133–134 and English clauses; it remains non-approved.
+- Economic clause-level supplement WI-CHARTER-AUD-8P-01-CL v0.1 is merged in PR #232; this is acceptance of the audit record only, not Charter approval. It records visually verified Persian PDF pp. 90–91 alongside Word pp. 133–134 and English clauses.
+- Technology clause-level supplement WI-CHARTER-AUD-8P-02-CL v0.1 is tracked in PR #233 (OPEN / DRAFT / UNMERGED). It corrects Word pagination to pp. 134–136 and confirms Persian PDF pp. 91–92, where p. 92 contains the remaining references and begins Pillar 3.
 
 ## 5. Verification and remaining controls
 
@@ -55,3 +56,13 @@
 - Missing at this stage: original DOCX's source upload date/author metadata review; PDF embedded metadata and page-by-page OCR verification; English PDF clause-level mapping; any external signature or authenticity validation.
 - The two Persian sources remain co-primary and independent. The English file is a comparison edition, not a replacement.
 - GitHub PR merge state is not a source approval. No PR is to be merged without explicit user approval.
+
+
+## Clause-level audit supplements — 2027-01-01
+
+| Record | Scope | GitHub status | Evidence note |
+|---|---|---|---|
+| WI-CHARTER-AUD-8P-01-CL v0.1 | Persian Part III, Pillar 1 — Economy | PR #232 MERGED 2026-12-31 22:52:00 UTC | Word pp. 133–134; PDF pp. 90–91; audit artifact only |
+| WI-CHARTER-AUD-8P-02-CL v0.1 | Persian Part III, Pillar 2 — Technology, Science and Ethical Innovation | PR #233 OPEN / DRAFT / UNMERGED | Word pp. 134–136, extract lines 1650–1671; PDF pp. 91–92; audit artifact only |
+
+The technology supplement also records a pagination correction to the earlier thematic audit: Word pp. 134–136 (not pp. 135–136). PDF pp. 91–92 remains correct because page 92 carries the Pillar 2 references before Pillar 3 begins.

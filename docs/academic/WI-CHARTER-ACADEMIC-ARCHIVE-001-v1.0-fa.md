@@ -111,7 +111,7 @@ The sequence is documented in WI-CHARTER-PART-III-ORDER-CORRECTION-001. The Engl
 
 ## 9. Completion roadmap
 
-1. Continue clause-level comparison pillar by pillar, starting with WI-CHARTER-AUD-8P-01-CL v0.1; PR #232 is DRAFT / OPEN and unmerged.
+1. Continue clause-level comparison pillar by pillar. Economic supplement WI-CHARTER-AUD-8P-01-CL v0.1 was merged through PR #232 on 2026-12-31 22:52:00 UTC (audit artifact only). Technology supplement WI-CHARTER-AUD-8P-02-CL v0.1 is proposed in PR #233 (OPEN / DRAFT / UNMERGED).
 2. Complete clause-level comparison of both Persian master sources against the English edition, including visual page-by-page review of the scanned Persian PDF.
 3. Complete the master clause register and crosswalks for the 9+8 pillars and Principles Zero–Fifteen.
 4. Verify scientific, legal, philosophical, religious, and literary references with source identifiers and confidence/status.
@@ -127,9 +127,20 @@ The sequence is documented in WI-CHARTER-PART-III-ORDER-CORRECTION-001. The Engl
 - WisdomPact repository: https://github.com/Wisdom-Intercessor/WisdomPact
 - Eight-pillar audit records: PRs #222 and #224–#230, all MERGED.
 - Cross-pillar synthesis PR #231 (MERGED 2026-12-31): https://github.com/Wisdom-Intercessor/WisdomPact/pull/231
-- Economic clause-level supplement WI-CHARTER-AUD-8P-01-CL v0.1; PR #232 (OPEN / DRAFT / UNMERGED): https://github.com/Wisdom-Intercessor/WisdomPact/pull/232
+- Economic clause-level supplement WI-CHARTER-AUD-8P-01-CL v0.1; PR #232 (MERGED 2026-12-31): https://github.com/Wisdom-Intercessor/WisdomPact/pull/232
+- Technology clause-level supplement WI-CHARTER-AUD-8P-02-CL v0.1; PR #233 (OPEN / DRAFT / UNMERGED): https://github.com/Wisdom-Intercessor/WisdomPact/pull/233
 - Cross-pillar synthesis file: https://github.com/Wisdom-Intercessor/WisdomPact/blob/main/docs/audit/traceability/WI-CHARTER-AUD-8P-X-Cross-Pillar-Synthesis-Conflict-Register-fa-en-v0.1.md
 
 ## 11. Authority and limitations
 
 This file is the master archive index for the academic-version Charter collection. It records current status; it does not authorize changes to master sources, merging PRs, claims of university approval, publication, or external submission. Each claim remains subject to its own evidence and recorded status.
+
+
+## 12. Route-control checkpoint — clause-level audit sequence
+
+- The current workstream remains the source-grounded academic audit of the Charter; Notion/GitHub synchronization is administrative support, not a parallel goal.
+- Part III, Pillar 1 economic clause supplement WI-CHARTER-AUD-8P-01-CL v0.1 is merged via PR #232; merge means the audit record is in main, not that Charter text or recommendations are approved.
+- Part III, Pillar 2 technology clause supplement WI-CHARTER-AUD-8P-02-CL v0.1 is proposed via PR #233 (OPEN / DRAFT / UNMERGED).
+- Scope guardrail: English Principle 14 is broader than Persian Pillar 2. Related AI, biotechnology, privacy, cybersecurity, IP and bioethics provisions must be marked as related English expansions unless a source-level Persian match is demonstrated.
+- Next sequential target after Pillar 2 is Persian Part III, Pillar 3 — Environment and the Sustainability of Life — cross-referenced with, but not duplicating, its existing thematic audit.
+- Persian master sources and the English comparison source remain unmodified. WisdomPact RC remains HOLD.
