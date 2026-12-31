@@ -31,7 +31,7 @@
 
 - Notion archive parent: https://app.notion.com/p/4471e4cae7e5818f9426f2540c0b1f50
 - GitHub repository: https://github.com/Wisdom-Intercessor/WisdomPact
-- Related economic pillar audit: Notion page WI-CHARTER-AUD-8P-01; GitHub PR #222 (OPEN / DRAFT / UNMERGED).
+- Related economic pillar audit: Notion page WI-CHARTER-AUD-8P-01; GitHub PR #222 MERGED (audit artifact only). Clause-level supplement WI-CHARTER-AUD-8P-01-CL v0.1: PR #232 OPEN / DRAFT / UNMERGED.
 - Eight individual Part III audit files are in GitHub main:
   - WI-CHARTER-AUD-8P-01 — PR #222 — blob SHA `02d27de134c9a62bbc28be089b86ca3ecebc7332`.
   - WI-CHARTER-AUD-8P-02 — PR #224 — blob SHA `6c8e8ba6bcb0f1f09f99536cdfc893f53ea30aa3`.
@@ -41,10 +41,11 @@
   - WI-CHARTER-AUD-8P-06 — PR #228 — blob SHA `bc8ba338e409cb2225e4c04b353401605cf8ac31`.
   - WI-CHARTER-AUD-8P-07 — PR #229 — blob SHA `f2266a2b8a14dcd98cb9b13b8c34ecb8195a54c6`.
   - WI-CHARTER-AUD-8P-08 — PR #230 — blob SHA `0286d87bdc3c4a94365782bd2fe4e91efc9159f3`.
-- Cross-pillar synthesis WI-CHARTER-AUD-8P-X v0.1: GitHub PR #231 OPEN / DRAFT / UNMERGED; commit `eacc56ff90007df94bce90d45ff3745fc9d0e21f`.
-- Synthesis file: https://github.com/Wisdom-Intercessor/WisdomPact/blob/audit/8p-cross-pillar-synthesis-v0.1/docs/audit/traceability/WI-CHARTER-AUD-8P-X-Cross-Pillar-Synthesis-Conflict-Register-fa-en-v0.1.md
+- Cross-pillar synthesis WI-CHARTER-AUD-8P-X v0.1: GitHub PR #231 MERGED on 2026-12-31 22:43:45 UTC; merge commit `9d4e081730714e4e142ef579b93e3fad9787fbf2`. The PR merge accepts the audit record only; it is not Charter approval.
+- Synthesis file: https://github.com/Wisdom-Intercessor/WisdomPact/blob/main/docs/audit/traceability/WI-CHARTER-AUD-8P-X-Cross-Pillar-Synthesis-Conflict-Register-fa-en-v0.1.md
 - Notion synthesis page: https://app.notion.com/p/4471e4cae7e5817cb3cef06463bacc00?pvs=204
-- The merged status of PRs #222 and #224–#230 means the audit records are in main; it does not certify or approve the Charter.
+- The merged status of PRs #222 and #224–#231 means the audit records are in main; it does not certify or approve the Charter.
+- Economic clause-level supplement WI-CHARTER-AUD-8P-01-CL v0.1 is tracked in PR #232 (OPEN / DRAFT / UNMERGED). The supplement records visually verified Persian PDF pp. 90–91 alongside Word pp. 133–134 and English clauses; it remains non-approved.
 
 ## 5. Verification and remaining controls
 
