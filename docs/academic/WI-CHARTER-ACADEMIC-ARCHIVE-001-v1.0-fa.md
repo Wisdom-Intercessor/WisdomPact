@@ -84,7 +84,8 @@ The two Persian mother sources present the following eight pillars in this order
 - Pillar 5 (Creativity, Arts and Civilizational Inspiration): **WI-CHARTER-AUD-8P-05 v0.1**; GitHub PR **#227**, OPEN / DRAFT / UNMERGED.
 - Pillar 6 (Generations and Intergenerational Responsibility): **WI-CHARTER-AUD-8P-06 v0.1**; GitHub PR **#228**, OPEN / DRAFT / UNMERGED.
 - Pillar 7 (Wisdom-Centered Governance and Global Cooperation): **WI-CHARTER-AUD-8P-07 v0.1**; GitHub PR **#229**, OPEN / DRAFT / UNMERGED.
-- The exact Persian eight-pillar sequence is recorded in **WI-CHARTER-PART-III-ORDER-CORRECTION-001 v0.1** and the corresponding correction file in PR **#225**. Pillar 8 remains to be audited.
+- Pillar 8 (Cosmic Connection and the Human Future): **WI-CHARTER-AUD-8P-08 v0.1**; GitHub PR **#230**, OPEN / DRAFT / UNMERGED.
+- All eight Persian civilizational pillars now have separate working audit records. Clause-level consolidation, source validation and final quality review remain open.
 
 ## 6. Key structural findings
 
@@ -117,7 +118,7 @@ The two Persian mother sources present the following eight pillars in this order
 
 ## 9. Completion roadmap
 
-1. Complete the remaining Persian civilizational pillar (Pillar 8) with a separate Notion and GitHub audit record.
+1. Consolidate the eight pillar audit records into a cross-pillar synthesis and discrepancy register.
 2. Complete clause-level comparison of both Persian master sources against the English edition, including visual page-by-page review of the scanned Persian PDF.
 3. Complete the master clause register and crosswalks for the 9+8 pillars and Principles Zero–Fifteen.
 4. Verify scientific, legal, philosophical, religious, and literary references with source identifiers and confidence/status.
@@ -141,6 +142,8 @@ The two Persian mother sources present the following eight pillars in this order
 - Generations and intergenerational responsibility audit file: https://github.com/Wisdom-Intercessor/WisdomPact/blob/audit/8p-intergenerational-responsibility-fa-en-v0.1/docs/audit/traceability/WI-CHARTER-AUD-8P-06-Generations-Intergenerational-Responsibility-fa-en-v0.1.md
 - Wisdom-centered governance and global cooperation audit PR #229 (OPEN / DRAFT / UNMERGED): https://github.com/Wisdom-Intercessor/WisdomPact/pull/229
 - Wisdom-centered governance and global cooperation audit file: https://github.com/Wisdom-Intercessor/WisdomPact/blob/audit/8p-wisdom-governance-global-cooperation-fa-en-v0.1/docs/audit/traceability/WI-CHARTER-AUD-8P-07-Wisdom-Centered-Governance-Global-Cooperation-fa-en-v0.1.md
+- Cosmic connection and human future audit PR #230 (OPEN / DRAFT / UNMERGED): https://github.com/Wisdom-Intercessor/WisdomPact/pull/230
+- Cosmic connection and human future audit file: https://github.com/Wisdom-Intercessor/WisdomPact/blob/audit/8p-cosmic-connection-human-future-fa-en-v0.1/docs/audit/traceability/WI-CHARTER-AUD-8P-08-Cosmic-Connection-Human-Future-fa-en-v0.1.md
 - Security, peace and civilizational justice audit file: https://github.com/Wisdom-Intercessor/WisdomPact/blob/audit/8p-civilizational-security-peace-fa-en-v0.1/docs/audit/traceability/WI-CHARTER-AUD-8P-04-Security-Peace-Civilizational-Justice-fa-en-v0.1.md
 - Source and artifact registry: https://github.com/Wisdom-Intercessor/WisdomPact/blob/audit/academic-archive-registry-and-8p-02-v0.1/docs/academic/registry/WI-CHARTER-ARCHIVE-REG-001-source-artifact-register-v0.1.md
 - Environmental audit file: https://github.com/Wisdom-Intercessor/WisdomPact/blob/audit/8p-environmental-sustainability-fa-en-v0.1/docs/audit/traceability/WI-CHARTER-AUD-8P-03-Environmental-Sustainability-fa-en-v0.1.md
