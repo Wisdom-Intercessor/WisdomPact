@@ -78,7 +78,7 @@ The sequence is documented in WI-CHARTER-PART-III-ORDER-CORRECTION-001. The Engl
 - Water, Soil, Fire, and Air: working audits exist; scientific claims, sources, legal responsibility, privacy, security, and measurable indicators require further validation.
 - Part II, pillars 4–9: topic-level working audits and proposed improvements have been recorded; each status must be tracked separately in the master clause register.
 - Part III, pillars 1–8: eight independent audit records WI-CHARTER-AUD-8P-01 through WI-CHARTER-AUD-8P-08 are present in GitHub main; PRs #222 and #224–#230 are MERGED. The merge status refers to audit documentation only, not Charter approval.
-- Cross-pillar synthesis WI-CHARTER-AUD-8P-X v0.1 is recorded in Notion and proposed in GitHub PR #231 (OPEN / DRAFT / UNMERGED).
+- Cross-pillar synthesis WI-CHARTER-AUD-8P-X v0.1 is recorded in Notion and MERGED into GitHub main via PR #231 on 2026-12-31 22:43:45 UTC. This merge accepts the audit artifact only; it does not approve the Charter or proposed wording.
 
 ## 6. Key structural findings
 
@@ -111,7 +111,7 @@ The sequence is documented in WI-CHARTER-PART-III-ORDER-CORRECTION-001. The Engl
 
 ## 9. Completion roadmap
 
-1. Review and decide the cross-pillar synthesis WI-CHARTER-AUD-8P-X v0.1 (GitHub PR #231); do not treat the draft as approved.
+1. Continue clause-level comparison pillar by pillar, starting with WI-CHARTER-AUD-8P-01-CL v0.1; PR #232 is DRAFT / OPEN and unmerged.
 2. Complete clause-level comparison of both Persian master sources against the English edition, including visual page-by-page review of the scanned Persian PDF.
 3. Complete the master clause register and crosswalks for the 9+8 pillars and Principles Zero–Fifteen.
 4. Verify scientific, legal, philosophical, religious, and literary references with source identifiers and confidence/status.
@@ -126,8 +126,9 @@ The sequence is documented in WI-CHARTER-PART-III-ORDER-CORRECTION-001. The Engl
 - Notion economic pillar audit: https://app.notion.com/p/4471e4cae7e5817281efe71b0bac04c8?pvs=204
 - WisdomPact repository: https://github.com/Wisdom-Intercessor/WisdomPact
 - Eight-pillar audit records: PRs #222 and #224–#230, all MERGED.
-- Cross-pillar synthesis PR #231 (OPEN / DRAFT / UNMERGED): https://github.com/Wisdom-Intercessor/WisdomPact/pull/231
-- Cross-pillar synthesis file: https://github.com/Wisdom-Intercessor/WisdomPact/blob/audit/8p-cross-pillar-synthesis-v0.1/docs/audit/traceability/WI-CHARTER-AUD-8P-X-Cross-Pillar-Synthesis-Conflict-Register-fa-en-v0.1.md
+- Cross-pillar synthesis PR #231 (MERGED 2026-12-31): https://github.com/Wisdom-Intercessor/WisdomPact/pull/231
+- Economic clause-level supplement WI-CHARTER-AUD-8P-01-CL v0.1; PR #232 (OPEN / DRAFT / UNMERGED): https://github.com/Wisdom-Intercessor/WisdomPact/pull/232
+- Cross-pillar synthesis file: https://github.com/Wisdom-Intercessor/WisdomPact/blob/main/docs/audit/traceability/WI-CHARTER-AUD-8P-X-Cross-Pillar-Synthesis-Conflict-Register-fa-en-v0.1.md
 
 ## 11. Authority and limitations
 
