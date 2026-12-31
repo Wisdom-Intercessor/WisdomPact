@@ -31,8 +31,11 @@
 
 - Notion archive parent: https://app.notion.com/p/4471e4cae7e5818f9426f2540c0b1f50
 - GitHub repository: https://github.com/Wisdom-Intercessor/WisdomPact
-- Related economic pillar audit: Notion page WI-CHARTER-AUD-8P-01; GitHub PR #222 (OPEN / DRAFT / UNMERGED).
-- Current registry PR: to be linked after creation and read-back.
+- Economic pillar audit WI-CHARTER-AUD-8P-01: GitHub PR #222 (OPEN / DRAFT / UNMERGED).
+- Technology pillar audit WI-CHARTER-AUD-8P-02: file commit dbe66809ee0268e7087bc1b4314e8cfb43725171; blob SHA 6c8e8ba6bcb0f1f09f99536cdfc893f53ea30aa3; GitHub PR #224 (OPEN / DRAFT / UNMERGED).
+- Environmental pillar audit WI-CHARTER-AUD-8P-03: file commit 5c11eab274957f04568e16d7df33e3f5a03427a2; blob SHA 6754bcf4f632a5b8eaaaa3be197d57fcea96bbd3; GitHub PR #225 (OPEN / DRAFT / UNMERGED).
+- Security, peace and civilizational justice audit WI-CHARTER-AUD-8P-04: file commit 03d84583bf5a67da61e2b549dc1961fdc49fee72; blob SHA d6cc75b99fd9882e5fe8a1c2f1726222c9d8af62; GitHub PR #226 (OPEN / DRAFT / UNMERGED).
+- PR status is a review/workflow status, not a source approval or a legal/academic certification.
 
 ## 5. Verification and remaining controls
 
