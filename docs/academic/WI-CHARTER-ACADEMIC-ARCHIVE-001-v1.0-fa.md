@@ -58,18 +58,18 @@ General recorded finding: both Persian sources clearly retain a nine-pillar stru
 
 ### 4.3 Part III — Eight governance and civilizational pillars
 
-The working audit sequence is:
+The source-verified Persian sequence is:
 
-1. Fair, transparent, and wisdom-centered economy
-2. Ethical technology, science, and innovation
-3. Accountable governance and institutions
-4. Security, justice, and dispute resolution
-5. Environment and civilizational sustainability
-6. Cooperation and inter-community/global relations
-7. Measurement, monitoring, and accountability
-8. Institution-building and civilizational implementation mechanisms
+1. رکن اقتصاد عادلانه، شفاف و حکیمانه
+2. رکن فناوری، علم و نوآوری اخلاق‌محور
+3. رکن محیط‌زیست و پایدارسازی زندگی
+4. رکن امنیت، صلح و عدالت تمدنی
+5. رکن خلاقیت، هنر و الهام تمدنی
+6. رکن نسل‌ها و مسئولیت بین‌نسلی
+7. رکن حکمرانی حکمت‌محور و همکاری جهانی
+8. رکن پیوند کیهانی و آینده انسان
 
-These are working labels for organizing the audit. Where exact headings differ across Persian or English sources, the source heading and wording must be recorded verbatim; this index is not a replacement for source text.
+The sequence is documented in WI-CHARTER-PART-III-ORDER-CORRECTION-001. The English Part III “Seven Pillars of Existence” is a distinct ontological grouping and must not be used to rename or renumber the Persian eight pillars.
 
 ## 5. Recorded audit status
 
@@ -77,8 +77,8 @@ These are working labels for organizing the audit. Where exact headings differ a
 - Humanity and Spacetime: working audit exists; issues include the seven dimensions of the human being, Persian/English structural differences, and distinguishing philosophical metaphor from scientific proposition.
 - Water, Soil, Fire, and Air: working audits exist; scientific claims, sources, legal responsibility, privacy, security, and measurable indicators require further validation.
 - Part II, pillars 4–9: topic-level working audits and proposed improvements have been recorded; each status must be tracked separately in the master clause register.
-- Part III, pillar 1 (Economy): separate record **WI-CHARTER-AUD-8P-01 v0.1** exists in Notion and is proposed in GitHub PR **#222**, currently OPEN / DRAFT / UNMERGED.
-- Part III, pillars 2–8: detailed audits and independent records remain to be completed; they must not be represented as complete.
+- Part III, pillars 1–8: eight independent audit records WI-CHARTER-AUD-8P-01 through WI-CHARTER-AUD-8P-08 are present in GitHub main; PRs #222 and #224–#230 are MERGED. The merge status refers to audit documentation only, not Charter approval.
+- Cross-pillar synthesis WI-CHARTER-AUD-8P-X v0.1 is recorded in Notion and proposed in GitHub PR #231 (OPEN / DRAFT / UNMERGED).
 
 ## 6. Key structural findings
 
@@ -111,7 +111,7 @@ These are working labels for organizing the audit. Where exact headings differ a
 
 ## 9. Completion roadmap
 
-1. Complete the remaining seven pillars of Part III with separate Notion and GitHub audit records.
+1. Review and decide the cross-pillar synthesis WI-CHARTER-AUD-8P-X v0.1 (GitHub PR #231); do not treat the draft as approved.
 2. Complete clause-level comparison of both Persian master sources against the English edition, including visual page-by-page review of the scanned Persian PDF.
 3. Complete the master clause register and crosswalks for the 9+8 pillars and Principles Zero–Fifteen.
 4. Verify scientific, legal, philosophical, religious, and literary references with source identifiers and confidence/status.
@@ -125,7 +125,9 @@ These are working labels for organizing the audit. Where exact headings differ a
 - Notion master Charter page: https://app.notion.com/p/42b1e4cae7e5810b85afd75c62040c30?pvs=204
 - Notion economic pillar audit: https://app.notion.com/p/4471e4cae7e5817281efe71b0bac04c8?pvs=204
 - WisdomPact repository: https://github.com/Wisdom-Intercessor/WisdomPact
-- Economic audit PR #222 (OPEN / DRAFT / UNMERGED): https://github.com/Wisdom-Intercessor/WisdomPact/pull/222
+- Eight-pillar audit records: PRs #222 and #224–#230, all MERGED.
+- Cross-pillar synthesis PR #231 (OPEN / DRAFT / UNMERGED): https://github.com/Wisdom-Intercessor/WisdomPact/pull/231
+- Cross-pillar synthesis file: https://github.com/Wisdom-Intercessor/WisdomPact/blob/audit/8p-cross-pillar-synthesis-v0.1/docs/audit/traceability/WI-CHARTER-AUD-8P-X-Cross-Pillar-Synthesis-Conflict-Register-fa-en-v0.1.md
 
 ## 11. Authority and limitations
 
