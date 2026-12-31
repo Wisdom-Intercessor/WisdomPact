@@ -56,20 +56,20 @@ Previous working audits cover the opening, operational definition of wisdom, Pri
 
 General recorded finding: both Persian sources clearly retain a nine-pillar structure. The English edition redistributes related themes across principles, protocols, institutions, and indicators rather than retaining the same nine-pillar structure. Each pillar's detailed audit and clause-level evidence must remain independently traceable.
 
-### 4.3 Part III — Eight governance and civilizational pillars
+### 4.3 Persian eight civilizational pillars — source-verified order
 
-The working audit sequence is:
+The two Persian mother sources present the following eight pillars in this order:
 
-1. Fair, transparent, and wisdom-centered economy
-2. Ethical technology, science, and innovation
-3. Accountable governance and institutions
-4. Security, justice, and dispute resolution
-5. Environment and civilizational sustainability
-6. Cooperation and inter-community/global relations
-7. Measurement, monitoring, and accountability
-8. Institution-building and civilizational implementation mechanisms
+1. Fair, transparent, and wisdom-centered economy (رکن اقتصاد عادلانه، شفاف و حکیمانه)
+2. Ethical technology, science, and innovation (رکن فناوری، علم و نوآوری اخلاق‌محور)
+3. Environment and the sustainability of life (رکن محیط‌زیست و پایدارسازی زندگی)
+4. Security, peace, and civilizational justice (رکن امنیت، صلح و عدالت تمدنی)
+5. Creativity, art, and civilizational inspiration (رکن خلاقیت، هنر و الهام تمدنی)
+6. Generations and intergenerational responsibility (رکن نسل‌ها و مسئولیت بین‌نسلی)
+7. Wisdom-centered governance and global cooperation (رکن حکمرانی حکمت‌محور و همکاری جهانی)
+8. Cosmic connection and the human future (رکن پیوند کیهانی و آینده انسان)
 
-These are working labels for organizing the audit. Where exact headings differ across Persian or English sources, the source heading and wording must be recorded verbatim; this index is not a replacement for source text.
+**Structural distinction:** Part III of the English edition is titled “The Seven Pillars of Existence”. It is a different grouping and must not be conflated with this Persian eight-pillar sequence. English subject matter is to be cross-referenced thematically across principles, protocols, institutions, and indicators; no one-to-one structure is presumed.
 
 ## 5. Recorded audit status
 
@@ -77,8 +77,10 @@ These are working labels for organizing the audit. Where exact headings differ a
 - Humanity and Spacetime: working audit exists; issues include the seven dimensions of the human being, Persian/English structural differences, and distinguishing philosophical metaphor from scientific proposition.
 - Water, Soil, Fire, and Air: working audits exist; scientific claims, sources, legal responsibility, privacy, security, and measurable indicators require further validation.
 - Part II, pillars 4–9: topic-level working audits and proposed improvements have been recorded; each status must be tracked separately in the master clause register.
-- Part III, pillar 1 (Economy): separate record **WI-CHARTER-AUD-8P-01 v0.1** exists in Notion and is proposed in GitHub PR **#222**, currently OPEN / DRAFT / UNMERGED.
-- Part III, pillars 2–8: detailed audits and independent records remain to be completed; they must not be represented as complete.
+- Persian eight-pillar sequence, Pillar 1 (Economy): **WI-CHARTER-AUD-8P-01 v0.1**; GitHub PR **#222**, OPEN / DRAFT / UNMERGED.
+- Pillar 2 (Ethical technology, science, and innovation): **WI-CHARTER-AUD-8P-02 v0.1**; GitHub PR **#224**, OPEN / DRAFT / UNMERGED.
+- Pillar 3 (Environment and the sustainability of life): **WI-CHARTER-AUD-8P-03 v0.1**; GitHub PR **#225**, OPEN / DRAFT / UNMERGED.
+- The exact Persian eight-pillar sequence is recorded in **WI-CHARTER-PART-III-ORDER-CORRECTION-001 v0.1** and the corresponding correction file in PR **#225**. Pillars 4–8 remain to be audited.
 
 ## 6. Key structural findings
 
@@ -111,7 +113,7 @@ These are working labels for organizing the audit. Where exact headings differ a
 
 ## 9. Completion roadmap
 
-1. Complete the remaining seven pillars of Part III with separate Notion and GitHub audit records.
+1. Complete the remaining five Persian civilizational pillars (Pillars 4–8) with separate Notion and GitHub audit records.
 2. Complete clause-level comparison of both Persian master sources against the English edition, including visual page-by-page review of the scanned Persian PDF.
 3. Complete the master clause register and crosswalks for the 9+8 pillars and Principles Zero–Fifteen.
 4. Verify scientific, legal, philosophical, religious, and literary references with source identifiers and confidence/status.
@@ -126,6 +128,11 @@ These are working labels for organizing the audit. Where exact headings differ a
 - Notion economic pillar audit: https://app.notion.com/p/4471e4cae7e5817281efe71b0bac04c8?pvs=204
 - WisdomPact repository: https://github.com/Wisdom-Intercessor/WisdomPact
 - Economic audit PR #222 (OPEN / DRAFT / UNMERGED): https://github.com/Wisdom-Intercessor/WisdomPact/pull/222
+- Technology audit PR #224 (OPEN / DRAFT / UNMERGED): https://github.com/Wisdom-Intercessor/WisdomPact/pull/224
+- Environmental audit and Persian pillar-order correction PR #225 (OPEN / DRAFT / UNMERGED): https://github.com/Wisdom-Intercessor/WisdomPact/pull/225
+- Source and artifact registry: https://github.com/Wisdom-Intercessor/WisdomPact/blob/audit/academic-archive-registry-and-8p-02-v0.1/docs/academic/registry/WI-CHARTER-ARCHIVE-REG-001-source-artifact-register-v0.1.md
+- Environmental audit file: https://github.com/Wisdom-Intercessor/WisdomPact/blob/audit/8p-environmental-sustainability-fa-en-v0.1/docs/audit/traceability/WI-CHARTER-AUD-8P-03-Environmental-Sustainability-fa-en-v0.1.md
+- Persian eight-pillar correction: https://github.com/Wisdom-Intercessor/WisdomPact/blob/audit/8p-environmental-sustainability-fa-en-v0.1/docs/academic/registry/WI-CHARTER-PART-III-ORDER-CORRECTION-001-persian-eight-pillar-sequence-v0.1.md
 
 ## 11. Authority and limitations
 
