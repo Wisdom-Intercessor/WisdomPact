@@ -79,7 +79,7 @@ This status snapshot supersedes earlier stale status labels in this register. **
 | WI-CHARTER-AUD-8P-03-CL v0.1 | 3 — Environment and life sustainability | #234 | MERGED | 7e13437c08857bd19232f048df7c5513463ead9c |
 | WI-CHARTER-AUD-8P-04-CL v0.1 | 4 — Security, peace and civilizational justice | #235 | MERGED | edd46c0e068040dcfd95c2b45307b6194dc05cfa |
 | WI-CHARTER-AUD-8P-05-CL v0.1 | 5 — Creativity, arts and civilizational inspiration | #236 | MERGED | 41e8909525e6ec3e2b0df1259851ed8fc409e5bb |
-| WI-CHARTER-AUD-8P-06-CL v0.1 | 6 — Generations and intergenerational responsibility | #237 | OPEN / DRAFT / UNMERGED | Under review; no merge requested |
+| WI-CHARTER-AUD-8P-06-CL v0.1 | 6 — Generations and intergenerational responsibility | #237 | MERGED | 559dd2eaf60c7f17c1736a22a420ad2a9239b06a |
 
 The sixth-pillar supplement also corrects a narrow omission in the parent thematic crosswalk: English Part X, Covenant 7 (“The Covenant with Future Generations”) is an additional correspondence. No Persian or English mother-source text is changed.
 
@@ -96,6 +96,24 @@ This status snapshot supersedes earlier stale labels in this register. **MERGED*
 | WI-CHARTER-AUD-8P-04-CL v0.1 | 4 — Security, peace and civilizational justice | #235 | MERGED | edd46c0e068040dcfd95c2b45307b6194dc05cfa |
 | WI-CHARTER-AUD-8P-05-CL v0.1 | 5 — Creativity, arts and civilizational inspiration | #236 | MERGED | 41e8909525e6ec3e2b0df1259851ed8fc409e5bb |
 | WI-CHARTER-AUD-8P-06-CL v0.1 | 6 — Generations and intergenerational responsibility | #237 | MERGED | 559dd2eaf60c7f17c1736a22a420ad2a9239b06a |
-| WI-CHARTER-AUD-8P-07-CL v0.1 | 7 — Wisdom-centered governance and global cooperation | #238 | OPEN / DRAFT / UNMERGED | Under review; no merge requested |
+| WI-CHARTER-AUD-8P-07-CL v0.1 | 7 — Wisdom-centered governance and global cooperation | #238 | MERGED | e41194c4987917635341420b47aba71cc8e261a5 |
 
 The seventh-pillar supplement records GOV-01–GOV-07 and distinguishes the English institutional expansion from a direct translation of the Persian pillar. No mother-source text is changed.
+
+
+## Clause-level supplement — final pillar status snapshot (2027-01-01)
+
+The following table is based on live GitHub PR states checked on 2027-01-01. **MERGED** denotes repository acceptance of an audit artifact only; it does not approve the Charter, a translation, or recommendations.
+
+| Record | Persian pillar | PR | Current status | Merge commit / note |
+|---|---|---:|---|---|
+| WI-CHARTER-AUD-8P-01-CL v0.1 | 1 — Economy | #232 | MERGED | 29d6795e101df5032fbc01e5b75b4aa8397f4ea3 |
+| WI-CHARTER-AUD-8P-02-CL v0.1 | 2 — Technology, science and ethical innovation | #233 | MERGED | 887fa1c0e7e6df6e4367d3e52365928dbc833e8e |
+| WI-CHARTER-AUD-8P-03-CL v0.1 | 3 — Environment and life sustainability | #234 | MERGED | 7e13437c08857bd19232f048df7c5513463ead9c |
+| WI-CHARTER-AUD-8P-04-CL v0.1 | 4 — Security, peace and civilizational justice | #235 | MERGED | edd46c0e068040dcfd95c2b45307b6194dc05cfa |
+| WI-CHARTER-AUD-8P-05-CL v0.1 | 5 — Creativity, arts and civilizational inspiration | #236 | MERGED | 41e8909525e6ec3e2b0df1259851ed8fc409e5bb |
+| WI-CHARTER-AUD-8P-06-CL v0.1 | 6 — Generations and intergenerational responsibility | #237 | MERGED | 559dd2eaf60c7f17c1736a22a420ad2a9239b06a |
+| WI-CHARTER-AUD-8P-07-CL v0.1 | 7 — Wisdom-centered governance and global cooperation | #238 | MERGED | e41194c4987917635341420b47aba71cc8e261a5 |
+| WI-CHARTER-AUD-8P-08-CL v0.1 | 8 — Cosmic connection and the human future | #239 | OPEN / DRAFT / UNMERGED | Under review; no merge requested |
+
+The eighth-pillar supplement corrects the Word source span to pp. 146–148 (the heading begins at the end of p. 146), adds the English Part I Preface, Part II Taoism reference and Part XI Technical Appendix to traceability, and separates cosmological evidence from philosophical, theological and metaphorical statements. It keeps outer-space law conditional; the Persian pillar does not itself establish a space programme.
