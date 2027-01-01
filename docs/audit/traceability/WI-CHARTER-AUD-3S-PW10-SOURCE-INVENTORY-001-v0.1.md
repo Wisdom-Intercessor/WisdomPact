@@ -16,7 +16,7 @@ The source contains 2,970 paragraph objects, indexed 0–2969. P-W-10 occupies i
 ## 3. Structural inventory and non-empty paragraph locators
 
 ### A. Hymn of Eternal Wisdom (2756–2811)
-Non-empty indices (32):
+Non-empty indices (40):
 2756, 2758, 2760, 2761, 2762, 2765, 2766, 2767, 2769, 2770, 2771, 2773, 2774, 2776, 2777, 2779, 2780, 2782, 2783, 2784, 2786, 2787, 2788, 2790, 2791, 2792, 2793, 2795, 2796, 2797, 2798, 2799, 2801, 2803, 2804, 2805, 2807, 2808, 2809, 2811.
 
 ### B. Covenant of Eternal Wisdom (2812–2932)
