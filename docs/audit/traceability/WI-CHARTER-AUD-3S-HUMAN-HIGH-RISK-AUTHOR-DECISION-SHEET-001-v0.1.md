@@ -276,7 +276,7 @@ No choice in this table has been made on the author's behalf. The “recommended
 4. Siracusa Principles on the Limitation and Derogation Provisions in the ICCPR, UN Doc E/CN.4/1985/4 (1985): https://www.globalhealthrights.org/wp-content/uploads/2014/07/The-Siracusa-Principles-_English.pdf
 5. United Nations and the Rule of Law, “Rule of Law and Human Rights”: https://www.un.org/ruleoflaw/en/rule-of-law-and-human-rights
 6. Convention on the Rights of the Child, especially Articles 2–6, 12–16, 24 and 28: https://www.unicef.org/child-rights-convention/convention-text
-7. Committee on the Rights of the Child, General Comment No. 14 (2013), best interests of the child: https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=7uKlICxQnPZyLK78r0hxLOyVylUZC5g%2Fb%2B6mE%2FYKwn%2BJ0Fuy7GusUWoXSh3dPbIzFhqlIeG9fsE4Q%2BpGVTrEyQ%3D%3D
+7. Committee on the Rights of the Child, General Comment No. 14 (2013), best interests of the child: https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=DO9rxZzDaPtXtL5vYl4TVIOPdtRwqB%2F5RP8nGBc6dIbjwwOZ8oWV8NMXKXndtl%2FlbkIaBsdptgJYamqxFSdS4A%3D%3D
 8. International Covenant on Economic, Social and Cultural Rights, Articles 2 and 12: https://dppa.un.org/sites/default/files/2026-03/International_Covenant_on_Economic_Social_Cultural_Rights.pdf
 9. CESCR, General Comment No. 14, The Right to the Highest Attainable Standard of Health (Art. 12), E/C.12/2000/4: https://www.ohchr.org/sites/default/files/Documents/Issues/Women/WRGS/Health/GC14.pdf
 10. Convention on the Rights of Persons with Disabilities, Articles 12 and 25: https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html
