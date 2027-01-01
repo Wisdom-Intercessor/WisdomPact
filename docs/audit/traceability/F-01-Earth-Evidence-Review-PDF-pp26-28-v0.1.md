@@ -176,3 +176,22 @@ For every item, the next evidence record must contain: exact source title; autho
 ۴. گام بعد: تعیین نشانی دقیق منابع به‌صورت موردبه‌مورد؛ ابتدا P26-01 (IPCC/UNESCO) و P26-03 تا P26-07 (ارجاعات دینی)، سپس انتساب‌های فلسفی و ادبی.  
 ۵. فقط پس از راستی‌آزمایی منبع، ادعا به بند عملیاتی مشخص پیوند داده و وضعیت حفظ، فشرده‌سازی، گسترش، انتقال یا حذف آن بررسی شود.  
 ۶. وضعیت WisdomPact RC همچنان **HOLD** است. این ممیزی متن منشور، اقلام انتشار، GitHub Pages، استقرار، DNS، میزبانی یا سطح دسترسی مخزن را تغییر نمی‌دهد.
+
+
+## 6. Page 28 visual transcription correction
+
+Direct inspection of the supplied scan image for physical PDF page 28 establishes the following source readings:
+
+- **P28-02 (Shahnameh):** «زمین آفریننده جان است.»
+- **P28-04 (Mowlavi):** «در زمین و آسمان بی‌حکمتت کاری نشد.»
+
+These are transcriptions of the wording printed in the Charter, not authentication of the literary attributions. The scan supplies no exact work/verse locator or edition for either item. Both remain QUOTE_UNVERIFIED and REFERENCE_UNRESOLVED; do not mark them VERIFIED or PRESERVED without independent primary-text verification.
+
+### اصلاح رونویسی صفحه ۲۸
+
+بازبینی مستقیم تصویر اسکن‌شده صفحه ۲۸، این دو خوانش را تثبیت می‌کند:
+
+- **P28-02 (شاهنامه):** «زمین آفریننده جان است.»
+- **P28-04 (مولوی):** «در زمین و آسمان بی‌حکمتت کاری نشد.»
+
+این‌ها فقط رونویسی متن چاپ‌شده در منشورند و اصالت انتساب ادبی را اثبات نمی‌کنند. برای هیچ‌یک مأخذ دقیق، شماره بیت/بخش یا نسخه معتبر در خود منبع ارائه نشده است. هر دو مورد همچنان QUOTE_UNVERIFIED و REFERENCE_UNRESOLVED هستند و بدون راستی‌آزمایی مستقل نباید VERIFIED یا PRESERVED شوند.
