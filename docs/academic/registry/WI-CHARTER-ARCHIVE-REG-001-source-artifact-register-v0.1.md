@@ -117,3 +117,21 @@ The following table is based on live GitHub PR states checked on 2027-01-01. **M
 | WI-CHARTER-AUD-8P-08-CL v0.1 | 8 — Cosmic connection and the human future | #239 | OPEN / DRAFT / UNMERGED | Under review; no merge requested |
 
 The eighth-pillar supplement corrects the Word source span to pp. 146–148 (the heading begins at the end of p. 146), adds the English Part I Preface, Part II Taoism reference and Part XI Technical Appendix to traceability, and separates cosmological evidence from philosophical, theological and metaphorical statements. It keeps outer-space law conditional; the Persian pillar does not itself establish a space programme.
+
+
+## Clause-level cross-pillar integration — current status snapshot (2027-01-01)
+
+All eight individual clause-level supplements were checked against live GitHub PR state and fetched from `main`. **MERGED** means the audit artifact is in the repository; it does not approve the Charter or the audit recommendations.
+
+| Pillar | Clause-level record | PR | Status | Merge commit |
+|---|---|---:|---|---|
+| 1. Economy | WI-CHARTER-AUD-8P-01-CL v0.1 | #232 | MERGED | 29d6795e101df5032fbc01e5b75b4aa8397f4ea3 |
+| 2. Technology | WI-CHARTER-AUD-8P-02-CL v0.1 | #233 | MERGED | 887fa1c0e7e6df6e4367d3e52365928dbc833e8e |
+| 3. Environment | WI-CHARTER-AUD-8P-03-CL v0.1 | #234 | MERGED | 7e13437c08857bd19232f048df7c5513463ead9c |
+| 4. Security and peace | WI-CHARTER-AUD-8P-04-CL v0.1 | #235 | MERGED | edd46c0e068040dcfd95c2b45307b6194dc05cfa |
+| 5. Creativity and arts | WI-CHARTER-AUD-8P-05-CL v0.1 | #236 | MERGED | 41e8909525e6ec3e2b0df1259851ed8fc409e5bb |
+| 6. Generations | WI-CHARTER-AUD-8P-06-CL v0.1 | #237 | MERGED | 559dd2eaf60c7f17c1736a22a420ad2a9239b06a |
+| 7. Wisdom-centered governance | WI-CHARTER-AUD-8P-07-CL v0.1 | #238 | MERGED | e41194c4987917635341420b47aba71cc8e261a5 |
+| 8. Cosmic connection | WI-CHARTER-AUD-8P-08-CL v0.1 | #239 | MERGED | 23b4b8dcbeffcdb0f78d8c6b1e72b710a642e7d4 |
+
+The eight registers total **71 coded source units**. The separate cross-pillar clause integration is `WI-CHARTER-AUD-8P-X-CL v0.1`, proposed through PR #240 (OPEN / DRAFT / UNMERGED). Its record adds clause-level links to X-01–X-12 and six specific sub-issues SX-13–SX-18. The Persian Word, scanned PDF and English comparison source texts remain unchanged; RC remains HOLD.
