@@ -9,7 +9,7 @@
 
 Under the literary documentation section, item 3 is headed «مولوی». The page image has now been reopened at PDF page 28. The visible printed fragment reads:
 
-> «در زمین و آسمان این حکمت کای نشدی،»
+> «در زمین و آسمان بی‌حکمتت کاری نشد.»
 
 The earlier question mark after «کای» is not visible in the scan and is removed from this controlled transcription. The unusual wording is legible in the scan; its syntax, intended meaning, exact literary source and attribution remain unresolved.
 
