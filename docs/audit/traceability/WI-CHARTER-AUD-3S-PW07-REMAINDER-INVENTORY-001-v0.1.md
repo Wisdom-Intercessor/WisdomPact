@@ -50,15 +50,15 @@ This is an inventory/classification pass only. It does not establish a counterpa
 ## 4. Coverage accounting
 
 - Paragraph indices in scope: 21 (2130–2150 inclusive).
-- Non-empty paragraphs: 9 (2131, 2132, 2135, 2137, 2139–2147; note that this list contains 12 indices, therefore the verified count is **12 non-empty paragraphs**).
-- Empty paragraphs: 9 (2130, 2133, 2134, 2136, 2138, 2148, 2149, 2150).
+- Non-empty paragraphs: 13 (¶2131, ¶2132, ¶2135, ¶2137, and ¶2139–2147).
+- Empty paragraphs: 8 (¶2130, ¶2133, ¶2134, ¶2136, ¶2138, ¶2148, ¶2149, ¶2150).
 - Structural divider: 1 (¶2135).
 - Heading: 1 (¶2137).
 - Candidate normative duty: 1 compound unit (¶2131–2132).
 - Oath/pledge sequence: 1 sequence comprising ¶2139–2147, with internal lines retained separately.
 - Author-review flag: ¶2144–2145.
 
-**Correction to arithmetic:** the 21 paragraph indices comprise 12 non-empty and 9 empty paragraphs. The non-empty indices are ¶2131, ¶2132, ¶2135, ¶2137, and ¶2139–2147.
+**Arithmetic check:** the 21 paragraph indices comprise 13 non-empty and 8 empty paragraphs. The non-empty indices are ¶2131, ¶2132, ¶2135, ¶2137, and ¶2139–2147.
 
 ## 5. Open items
 
