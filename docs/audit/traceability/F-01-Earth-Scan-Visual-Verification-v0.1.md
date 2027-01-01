@@ -110,16 +110,16 @@ This pass does **not** certify semantic equivalence, legal validity, scientific 
 
 A fresh visual read of the original scan at PDF page 28 resolves two transcription mismatches in the earlier inventory:
 
-- **P28-02 (Shahnameh):** the image reads «زمین آفریننده جان است.» The spelling «آفریننده» is retained exactly as printed; it is not normalized to «آفریننده».
-- **P28-04 (Mowlavi):** the image reads «در زمین و آسمان بی‌حکمتت کاری نشد.». The image does not show a question mark after «کای». The previous inventory wording «در زمین و آسمان بی‌حکمتت کاری نشد» is not what appears in the scan and is withdrawn as a transcription of the mother source.
+- **P28-02 (Shahnameh):** the image reads «زمین آفریننده جان است.» The spelling is transcribed exactly as printed. This establishes the scan reading only; the literary attribution remains unverified.
+- **P28-04 (Mowlavi):** the image reads «در زمین و آسمان بی‌حکمتت کاری نشد.» The wording is transcribed exactly as printed. This establishes the scan reading only; the literary attribution and meaning remain unresolved.
 
-These corrections establish only the mother-source reading. They do not authenticate the Shahnameh or Mowlavi attribution, establish the intended meaning of the unusual Mowlavi phrase, or change either operative Charter edition. P28-02 and P28-04 remain unresolved as literary quotations.
+These corrections establish only the mother-source reading. They do not authenticate either literary attribution or establish the exact primary-text location. P28-02 and P28-04 remain unresolved as literary quotations, and neither is marked VERIFIED or PRESERVED.
 
 ### نسخه فارسی
 
 بازخوانی مستقیم تصویر اسکن‌شده صفحه ۲۸ دو اختلاف رونویسی در رجیستر پیشین را روشن کرد:
 
-- **P28-02 (شاهنامه):** عبارت چاپ‌شده در تصویر «زمین آفریننده جان است.» است. املای «آفریننده» عیناً حفظ می‌شود و به «آفریننده» تبدیل نمی‌شود.
-- **P28-04 (مولوی):** عبارت چاپ‌شده در تصویر «در زمین و آسمان بی‌حکمتت کاری نشد.» است. عبارت «در زمین و آسمان بی‌حکمتت کاری نشد» عیناً مطابق متن چاپ‌شده ثبت می‌شود؛ در این خوانش، هیچ بازسازی یا اصلاح ادبی انجام نشده است.
+- **P28-02 (شاهنامه):** عبارت چاپ‌شده در تصویر «زمین آفریننده جان است.» است. این عبارت عیناً مطابق تصویر ثبت می‌شود؛ اما انتساب ادبی آن هنوز راستی‌آزمایی نشده است.
+- **P28-04 (مولوی):** عبارت چاپ‌شده در تصویر «در زمین و آسمان بی‌حکمتت کاری نشد.» است. این عبارت عیناً مطابق تصویر ثبت می‌شود؛ اما انتساب ادبی و معنای آن همچنان حل‌نشده است.
 
-این اصلاح فقط خوانش منبع مادر را تثبیت می‌کند؛ انتساب به شاهنامه یا مولوی، معنای عبارت نامتعارف مولوی یا صحت نقل‌قول را اثبات نمی‌کند. وضعیت هر دو مورد از نظر اصالت نقل‌قول همچنان حل‌نشده است. هیچ‌یک از دو نسخه اجرایی منشور تغییر نمی‌کند.
+این اصلاح‌ها فقط خوانش منبع مادر را تثبیت می‌کنند و اصالت انتساب یا محل دقیق متن در آثار ادبی را اثبات نمی‌کنند. هیچ‌یک از دو مورد VERIFIED یا PRESERVED نیست و هیچ‌یک از دو نسخه اجرایی منشور تغییر نمی‌کند.
