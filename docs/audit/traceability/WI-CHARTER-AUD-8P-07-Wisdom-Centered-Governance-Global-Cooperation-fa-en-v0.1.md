@@ -193,3 +193,12 @@ The English edition therefore adds a substantial institutional scheme not set ou
 - No Wisdom Assembly, Wisdom Council, Wisdom Court, Network or Fund is asserted here to have a current legal mandate or authority merely by appearing in the Charter.
 - RC remains HOLD.
 - This record authorizes neither PR merge nor external submission or institutional correspondence.
+
+
+## Clause-level supplement and status correction — 2027-01-01
+
+The clause-level supplement `WI-CHARTER-AUD-8P-07-CL v0.1` is maintained as a separate record. It breaks the Persian pillar into GOV-01–GOV-07 and crosswalks the Persian source against English Protocol 4, Part VI Institutions 1–5, Part VII and Addenda A/B/F/G/H/J. It distinguishes thematic alignment from the English edition's structural expansion and records legitimacy, jurisdiction, due-process, independence, accountability and sovereignty safeguards.
+
+**Current GitHub state:** thematic audit PR #229 is MERGED (merge commit `fbac2b6d50ed8a4629ad00805c63aa78fce2a25a`). Any older OPEN / DRAFT / UNMERGED label in associated Notion content is superseded by the live repository state. The merge is acceptance of the audit record only, not approval of the Charter or its recommendations.
+
+The clause-level supplement is under separate review; neither Persian mother source has been changed; RC remains HOLD.
