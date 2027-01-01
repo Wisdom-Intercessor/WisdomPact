@@ -167,3 +167,16 @@ The archive index, source register and Persian eight-pillar order correction are
 **Academic release candidate:** HOLD.
 
 Next gate: validate this synthesis against the complete clause register and both Persian source texts; then produce a full discrepancy ledger with exact clause/page references before any final academic-edition approval decision.
+
+
+## 11. Clause-level integration update — 2027-01-01
+
+The eight clause-level supplements have now been independently fetched from the current `main` branch and integrated in `WI-CHARTER-AUD-8P-X-CL v0.1`. Their registers contain **71 traceability units**: ECO 9, TEC 9, ENV 9, SEC 9, ART 7, GEN 11, GOV 7 and COS 10.
+
+The new reconciliation links the 12 original cross-pillar issues (X-01–X-12) to exact clause IDs and adds six more specific sub-issues (SX-13–SX-18): artistic freedom versus security restrictions; traditional/collective cultural expression versus copyright, AI training and public access; legal status/standing of future generations; science-to-normative inference; indicator/impact-assessment governance; and proposed transnational Wisdom institutions versus existing legal authorities.
+
+**Source-page boundary correction:** the eighth Persian pillar's Word heading begins at the end of printed p. 146 and continues through pp. 147–148. Its complete Word span is **pp. 146–148**; PDF pp. 97–98 remain correct.
+
+**Current live GitHub state:** clause-level PRs #232–#239 are all MERGED. Their merge state means the audit records are present in `main`; it does not approve the Charter or the recommendations. The new integration supplement is tracked separately in PR #240 as OPEN / DRAFT / UNMERGED.
+
+The integrated record identifies additional rights and governance questions but does not amend the original X-01–X-12 register's conclusions. It refines traceability and keeps RC on HOLD. No mother-source text is changed.
