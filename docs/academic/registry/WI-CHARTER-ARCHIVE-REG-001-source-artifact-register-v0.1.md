@@ -31,7 +31,7 @@
 
 - Notion archive parent: https://app.notion.com/p/4471e4cae7e5818f9426f2540c0b1f50
 - GitHub repository: https://github.com/Wisdom-Intercessor/WisdomPact
-- Related economic pillar audit: Notion page WI-CHARTER-AUD-8P-01; GitHub PR #222 MERGED (audit artifact only). Clause-level supplement WI-CHARTER-AUD-8P-01-CL v0.1: PR #232 MERGED on 2026-12-31 22:52:00 UTC (audit artifact only). Technology clause-level supplement WI-CHARTER-AUD-8P-02-CL v0.1: PR #233 OPEN / DRAFT / UNMERGED.
+- Related economic pillar audit: Notion page WI-CHARTER-AUD-8P-01; GitHub PR #222 MERGED (audit artifact only). Clause-level supplement WI-CHARTER-AUD-8P-01-CL v0.1: PR #232 MERGED on 2026-12-31 22:52:00 UTC (audit artifact only). Technology clause-level supplement WI-CHARTER-AUD-8P-02-CL v0.1: PR #233 MERGED (merge commit 887fa1c0e7e6df6e4367d3e52365928dbc833e8e); audit artifact only.
 - Eight individual Part III audit files are in GitHub main:
   - WI-CHARTER-AUD-8P-01 — PR #222 — blob SHA `02d27de134c9a62bbc28be089b86ca3ecebc7332`.
   - WI-CHARTER-AUD-8P-02 — PR #224 — blob SHA `6c8e8ba6bcb0f1f09f99536cdfc893f53ea30aa3`.
@@ -63,6 +63,22 @@
 | Record | Scope | GitHub status | Evidence note |
 |---|---|---|---|
 | WI-CHARTER-AUD-8P-01-CL v0.1 | Persian Part III, Pillar 1 — Economy | PR #232 MERGED 2026-12-31 22:52:00 UTC | Word pp. 133–134; PDF pp. 90–91; audit artifact only |
-| WI-CHARTER-AUD-8P-02-CL v0.1 | Persian Part III, Pillar 2 — Technology, Science and Ethical Innovation | PR #233 OPEN / DRAFT / UNMERGED | Word pp. 134–136, extract lines 1650–1671; PDF pp. 91–92; audit artifact only |
+| WI-CHARTER-AUD-8P-02-CL v0.1 | Persian Part III, Pillar 2 — Technology, Science and Ethical Innovation | PR #233 MERGED | Word pp. 134–136, extract lines 1650–1671; PDF pp. 91–92; audit artifact only |
 
 The technology supplement also records a pagination correction to the earlier thematic audit: Word pp. 134–136 (not pp. 135–136). PDF pp. 91–92 remains correct because page 92 carries the Pillar 2 references before Pillar 3 begins.
+
+
+## Current clause-level supplement status — refreshed 2027-01-01
+
+This status snapshot supersedes earlier stale status labels in this register. **MERGED** means that an audit record was added to the repository; it does not approve the Charter or the recommendations contained in any audit.
+
+| Record | Persian pillar | PR | Current GitHub status | Merge commit / note |
+|---|---|---:|---|---|
+| WI-CHARTER-AUD-8P-01-CL v0.1 | 1 — Economy | #232 | MERGED | 29d6795e101df5032fbc01e5b75b4aa8397f4ea3 |
+| WI-CHARTER-AUD-8P-02-CL v0.1 | 2 — Technology, science and ethical innovation | #233 | MERGED | 887fa1c0e7e6df6e4367d3e52365928dbc833e8e |
+| WI-CHARTER-AUD-8P-03-CL v0.1 | 3 — Environment and life sustainability | #234 | MERGED | 7e13437c08857bd19232f048df7c5513463ead9c |
+| WI-CHARTER-AUD-8P-04-CL v0.1 | 4 — Security, peace and civilizational justice | #235 | MERGED | edd46c0e068040dcfd95c2b45307b6194dc05cfa |
+| WI-CHARTER-AUD-8P-05-CL v0.1 | 5 — Creativity, arts and civilizational inspiration | #236 | MERGED | 41e8909525e6ec3e2b0df1259851ed8fc409e5bb |
+| WI-CHARTER-AUD-8P-06-CL v0.1 | 6 — Generations and intergenerational responsibility | #237 | OPEN / DRAFT / UNMERGED | Under review; no merge requested |
+
+The sixth-pillar supplement also corrects a narrow omission in the parent thematic crosswalk: English Part X, Covenant 7 (“The Covenant with Future Generations”) is an additional correspondence. No Persian or English mother-source text is changed.
