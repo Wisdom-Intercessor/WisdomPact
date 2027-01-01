@@ -197,7 +197,7 @@ The English edition does not preserve the Persian five-principle local numbering
 
 | Source | Parent units | Enumerated child units in this tranche |
 |---|---:|---|
-| Persian Word | 5 parent principles; Principle Two has 3 internal sections | P1: 12; P2: 21 (9 propositions, 8 articles, 4 provisos); P3: 12; P4: 12; P5: 12; seven dimensions: 7; evidence groups: 22 listed references/claims plus 4 UDHR crosswalk entries; 2 diagrams |
+| Persian Word | 5 parent principles; Principle Two has 3 internal sections | P1: 12; P2: 21 (9 propositions, 8 articles, 4 provisos); P3: 12; P4: 12; P5: 12; seven dimensions: 7; evidence groups: 23 listed references/claims plus 4 UDHR crosswalk entries; 2 diagrams |
 | Persian scanned PDF | Same five-principle parent sequence and seven dimensions visible | Visual inventory of all pages 30–41; detailed text count remains provisional because PDF is scanned |
 | English v1.0 | Principles 4–8 plus distributed Part II/III/V/VII | Parent sequence and selected article/clause/note units located; complete count of all distributed English human-related units remains open |
 
