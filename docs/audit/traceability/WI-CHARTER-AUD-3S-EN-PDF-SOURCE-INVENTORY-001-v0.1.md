@@ -15,7 +15,9 @@ This is an independent structural inventory of the English PDF. It does not esta
 - Physical PDF page 1: title page.
 - Physical PDF page 2: title, subtitle “Rewritten, Structured and Operational Edition”, presenter, website, Version 1.0 · 2026.
 - Physical PDF page 3: “About This Edition”, edition metadata, and a non-binding/voluntary-acceptance statement attributed to Addendum A.
-- Physical PDF pages 4–9: contents pages (the contents list assigns printed page numbers 1–52 to the body).
+- Physical PDF page 4: “About This Edition” and edition metadata.
+- Physical PDF pages 5–8: contents pages (the contents list assigns printed page numbers 1–52 to the body).
+- Physical PDF page 9: beginning of Part I (printed page 1).
 
 ## 3. Thirteen-part macrostructure (printed page references)
 
@@ -37,26 +39,26 @@ This is an independent structural inventory of the English PDF. It does not esta
 
 ## 4. Part IV: Principles Zero–15
 
-The English contents and body identify the following 16 principles:
+The English contents and body identify the following 16 principles. The heading-level page locators below refer to physical PDF pages:
 
-0. Wisdom, the Origin and Purpose of Existence
-1. The Dignity of the Earth
-2. Protecting and Safeguarding the Environment
-3. Justice and the Sharing of the Earth's Resources
-4. The Dignity of the Human Being
-5. Birth and Death
-6. Human Responsibility Toward the Earth, the World and Others
-7. Human Justice and Universal Equality
-8. The Right to Health and Treatment
-9. The Law of Motion and Transformation in Spacetime
-10. The Bond of History, Present and Future
-11. Spatial and Temporal Justice
-12. The Most Pure Water
-13. The Soil of Beneficence
-14. The Fire of Knowledge
-15. Air – Wisdom
+0. Wisdom, the Origin and Purpose of Existence — p. 18
+1. The Dignity of the Earth — p. 18
+2. Protecting and Safeguarding the Environment — p. 19
+3. Justice and the Sharing of the Earth's Resources — p. 20
+4. The Dignity of the Human Being — p. 20
+5. Birth and Death — p. 21
+6. Human Responsibility Toward the Earth, the World and Others — p. 22
+7. Human Justice and Universal Equality — p. 22
+8. The Right to Health and Treatment — p. 23
+9. The Law of Motion and Transformation in Spacetime — p. 24
+10. The Bond of History, Present and Future — p. 24
+11. Spatial and Temporal Justice — p. 25
+12. The Most Pure Water — p. 26
+13. The Soil of Beneficence — p. 29
+14. The Fire of Knowledge — p. 32
+15. Air – Wisdom — p. 35
 
-Principles 12, 13, and 14 each have 16 numbered child provisions (12-1…12-16; 13-1…13-16; 14-1…14-16). Principle 15 has three child provisions (15-1…15-3). The contents list also records subheadings for the other parts; this inventory does not equate them to Persian paragraph units.
+Principles 12, 13, and 14 each have 16 numbered child provisions (12-1…12-16; 13-1…13-16; 14-1…14-16). Principle 15 has three child provisions (15-1…15-3). This yields 51 observed subprinciple headings in total. Heading ranges: Principle 12, physical pages 26–28; Principle 13, pp. 29–31; Principle 14, pp. 32–34; Principle 15, p. 35. The contents list also records subheadings for the other parts; this inventory does not equate them to Persian paragraph units.
 
 ## 5. Other enumerated structures
 
