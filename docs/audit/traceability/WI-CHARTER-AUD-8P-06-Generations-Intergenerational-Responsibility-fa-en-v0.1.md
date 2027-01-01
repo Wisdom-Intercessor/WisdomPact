@@ -163,3 +163,12 @@ The English edition contains substantial thematic material, and in several place
 - The UN Declaration on Future Generations and the December 2026 UN Handbook are comparative external benchmarks; they do not automatically amend the Charter or turn it into a treaty.
 - RC remains HOLD.
 - This record authorizes neither PR merge nor external submission or institutional correspondence.
+
+
+## Correction note — English crosswalk completeness (2027-01-01)
+
+A subsequent clause-level review identified one English correspondence not explicitly listed in the original thematic crosswalk: **Part X, Covenant 7 — “The Covenant with Future Generations.”** It commits not to sacrifice the future for short-term gain, to hand the Earth on in better health than received, and to leave a legacy future children can carry forward with pride. This is an additional future-generations provision and should be cross-referenced with GEN-02, GEN-03, GEN-08 and GEN-09 in the clause-level supplement. Its omission from the earlier crosswalk is corrected here; no source text is changed.
+
+**Current GitHub state:** parent thematic PR #228 is MERGED (merge commit: 4df46b470b4a3dea1c82edb9d73ca06a1a47600e). Any older OPEN / DRAFT / UNMERGED label in this record or its Notion page is superseded by the live repository state.
+
+The correction does not approve the Covenant wording as law, confer independent legal personality or standing on unborn persons, or change RC status. The December 2026 UN Handbook and the ICJ's 2025 climate advisory opinion are comparative sources only; legal effect remains bounded by the relevant legal system and applicable treaty/customary rules.
