@@ -2,7 +2,7 @@
 
 **Status:** WORKING / PROPOSED — independent audit record only; not an amendment or approval.  
 **Persian source title:** «رکن پیوند کیهانی و آینده انسان» — Pillar 8, the final pillar in the Persian eight-pillar civilizational sequence.  
-**Primary source scope:** Persian Word, printed pp. 147–148 (extracted lines around 1778–1801); Persian scanned PDF, pp. 97–98; English v1.0 distributed crosswalk: Principle Zero, English Part III (Seven Pillars of Existence), Principles 9–11, Principles 1–3 and 12–15, Part VII and Addenda C–F.
+**Primary source scope:** Persian Word, printed pp. 146–148 (extracted lines around 1778–1801; heading begins at the end of p. 146); Persian scanned PDF, pp. 97–98; English v1.0 distributed crosswalk: Principle Zero, English Part III (Seven Pillars of Existence), Principles 9–11, Principles 1–3 and 12–15, Part VII and Addenda C–F.
 
 ## 1. Persian source inventory and meaning
 
@@ -29,7 +29,7 @@ The Persian text calls this pillar the most comprehensive connection point among
 - Fritjof Capra, *The Tao of Physics*.
 - Qur'an 55:1–13, described by the source as verses concerning creation and cosmic order.
 
-The Word source contains the pillar at extracted lines around 1778–1801 and printed pp. 147–148. The scanned Persian PDF was visually inspected on pp. 97–98: page 97 contains the title, theory, three practical directions, connection to all pillars and historical examples; page 98 continues the references with Capra and Qur'an 55:1–13. The two Persian sources were treated independently; this confirms the inspected central content and order, not identical wording throughout both documents.
+The Word source contains the pillar at extracted lines around 1778–1801 and printed pp. 146–148; the heading begins at the end of p. 146. The scanned Persian PDF was visually inspected on pp. 97–98: page 97 contains the title, theory, three practical directions, connection to all pillars and historical examples; page 98 continues the references with Capra and Qur'an 55:1–13. The two Persian sources were treated independently; this confirms the inspected central content and order, not identical wording throughout both documents.
 
 ## 2. English crosswalk — strong conceptual correspondence, distributed structure
 
@@ -175,3 +175,18 @@ The Persian text mentions the cosmos, spacetime, nature and global resources. It
 - Scientific, philosophical, historical and religious statements are to be separately classified.
 - RC remains HOLD pending consolidation and cross-source quality review.
 - This record authorizes neither PR merge nor external submission or institutional correspondence.
+
+
+## Clause-level traceability and correction note — 2027-01-01
+
+The separate supplement `WI-CHARTER-AUD-8P-08-CL v0.1` records ten units (COS-01–COS-10) and compares the two co-primary Persian sources with the English edition in greater detail.
+
+**Pagination correction:** the Word pillar begins with its heading at the end of printed page 146, then continues on pp. 147–148. The correct Word page span is **146–148**, not 147–148. PDF pages 97–98 remain correct.
+
+**Additional English correspondence identified:** the earlier thematic crosswalk did not explicitly list the Part I Preface statement about an order extending “from galaxies to fundamental particles”; Part II's brief identification of Taoism as the way/path of existence; and Part XI's Technical Appendix claims about self-organization and game theory. These are now cross-referenced, each with a distinct evidence classification. The Preface and Principle Zero are ontological/philosophical claims as written, not proof that astrophysics has established cosmic purpose. The Technical Appendix's claim that Nash equilibrium makes cooperation the only optimal strategy is overgeneralized: equilibrium outcomes depend on the game's payoff structure, horizon, information and assumptions. Self-organization in selected systems does not prove one universal moral order or teleology.
+
+**Bibliographic precision:** *The Tao of Physics* was first published in 1975; the 2025 fiftieth-anniversary edition is a later edition and should not be silently substituted for an unspecified source edition. Qur'an 55:1–13 is a theological/ethical text concerning creation, celestial regularity and balance; it is not an empirical cosmology or astrophysics study.
+
+**Current GitHub state:** parent thematic PR #230 is MERGED (merge commit `e90a5a2ce7ea520fd6ae09f12358ffd7651beed0`). Any previous OPEN / DRAFT / UNMERGED status in Notion is superseded by the live GitHub state.
+
+No source wording is amended; this note corrects the audit record and expands traceability only.
